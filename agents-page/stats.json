@@ -1,15 +1,15 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-11-28T04:06:18.105131+05:30",
-  "candidates_surfaced": 234,
-  "auto_verified": 53,
+  "as_of": "2026-11-29T03:03:18.221555+05:30",
+  "candidates_surfaced": 231,
+  "auto_verified": 52,
   "auto_verified_pct": 23,
-  "escalated": 47,
+  "escalated": 46,
   "escalated_pct": 20,
-  "autonomous_commits": 53,
+  "autonomous_commits": 52,
   "operator_edited": 0,
-  "skipped": 132,
-  "cost_this_month_usd": 12.05,
+  "skipped": 131,
+  "cost_this_month_usd": 11.87,
   "cost_per_published_entry_usd": 0.23,
   "autonomous_commits_list": [
     {
@@ -134,16 +134,6 @@
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-councillor-arrested-over-controversial-remark-on-karur-stampede/article71635787.ece",
-      "reasoning": "The arrest of DMK councillor Teeta Saravanan is confirmed by three independent outlets (The Hindu, Times of India, Deccan Chronicle) and the underlying Karur stampede context is well-documented. However, this is primarily a political/factional development — a DMK member making a threatening remark a"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-plans-investment-conversion-conclave-in-nov-minister-to-visit-germany-to-attract-investment/article71636325.ece",
-      "reasoning": "The Hindu article (bylined, full text verified) reports two forward-looking governance actions: a planned TVK investment conversion conclave in November 2026 and Minister Keerthana's Germany visit in the first week of November. Both are attributed to unnamed 'sources' rather than a named government "
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-demands-apology-from-tamil-nadu-cm-vijay-for-detention-of-mids-professor/article71639187.ece",
@@ -368,24 +358,14 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-deepathoon-row-tamil-nadu-governor-arlekar-seeks-cm-vijays-report/article71744124.ece",
       "reasoning": "The core facts are well-corroborated across The Hindu, Rediff/PTI, Times Now, and SC Observer: Governor Arlekar did invoke Article 167(b) on November 25, 2026, seeking a report from CM Mr. Vijay on non-compliance with the Supreme Court's November 20 Thirupparankundram deepathoon order. However, esca"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece",
+      "reasoning": "The article is well-sourced from The Hindu (a credible outlet) and corroborated by an earlier The Hindu article from October 25, 2026, confirming the same underlying facts (September letter to AAI on Cheyyur/Gummidipoondi pre-feasibility). T.V. Somanathan's role as Cabinet Secretary is independently"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/mids-professor-alleges-police-harassment-over-fake-instagram-account/article71637364.ece",
-      "skip_reason": "This article reports a complaint filed by Prof. Kalaiyarasan alleging police harassment — a serious civil liberties concern, but not a trackable governance action by the CM Vijay administration. There"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/theni-jailbreak-palaniswami-dhinakaran-criticise-tvk-led-tamil-nadu-government/article71633060.ece",
-      "skip_reason": "This article covers opposition politicians (DMK's M.K. Stalin, AIADMK's Edappadi Palaniswami, AMMK's T.T.V. Dhinakaran) criticising the TVK government over the Theni sub-jail escape of 17 prisoners on"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-dhinakaran-urge-tamil-nadu-government-to-roll-back-hike-in-prices-of-dairy-by-products/article71633013.ece",
-      "skip_reason": "The candidate article is entirely about opposition political statements — AIADMK's Palaniswami and AMMK's Dhinakaran calling for a rollback of the Aavin dairy price hike. While the underlying governan"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-council-mayor-says-she-was-not-informed-of-timing-of-cm-vijays-northeast-monsoon-inspection/article71639545.ece",
@@ -1030,6 +1010,16 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-govt-has-acquired-only-24-of-land-required-for-railway-projects-ashwini-vaishnav/article71747955.ece",
       "skip_reason": "This article reports a statement made by Union Railways Minister Ashwini Vaishnaw — a BJP Central government minister — at a BJP party event (Constitution Day), criticising the TVK state government's "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-calls-tvk-kallakurichi-mlas-arrest-a-victory-for-aiadmks-sustained-agitations/article71753633.ece",
+      "skip_reason": "This article is purely opposition political commentary — AIADMK leader Palaniswami claiming the arrest of TVK MLA C. Arul Vignesh (Kallakurichi) as a 'victory' for AIADMK agitations. The underlying ev"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-palaniswami-condemns-tvk-led-govt-over-supreme-courts-remarks/article71753623.ece",
+      "skip_reason": "This article is about AIADMK general secretary Edappadi K. Palaniswami posting on X to condemn the TVK government — it is opposition political commentary, not a governance action. The underlying event"
     }
   ],
   "recent_commits": [
@@ -1095,10 +1085,10 @@
     }
   ],
   "last_run": {
-    "ts": "2026-11-28T04:06:15.216372+05:30",
-    "candidates": 12,
-    "published": 2,
-    "escalated": 2,
+    "ts": "2026-11-29T03:03:16.674350+05:30",
+    "candidates": 3,
+    "published": 0,
+    "escalated": 1,
     "errors": 0
   }
 }
