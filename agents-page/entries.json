@@ -554,24 +554,17 @@
   {
     "title": "🟢 CM Mr. Vijay distributes ₹21.34 cr to 1,06,704 CM Trophy winners; launches water sports academy and new scheme",
     "date": "October 29, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 959,
-        "output_tokens": 590,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Cabinet approves Social Justice Survey Commission — retired judge to head panel",
     "date": "October 29, 2026",
     "reasoning": {
       "drafter_usage": {
-        "input_tokens": 825,
-        "output_tokens": 825,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
+        "input_tokens": 726,
+        "output_tokens": 758,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
       }
     }
   },
@@ -590,14 +583,7 @@
   {
     "title": "🟢 CM Mr. Vijay inaugurates electrical labs at 30 ITIs; MoU signed for 40 more",
     "date": "October 28, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 967,
-        "output_tokens": 906,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Govt. sanctions five Model Registration Hubs — ₹7.84 cr, jurisdiction-free property and marriage registration",
