@@ -484,10 +484,10 @@
     "date": "November 1, 2026",
     "reasoning": {
       "drafter_usage": {
-        "input_tokens": 903,
-        "output_tokens": 725,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
+        "input_tokens": 1107,
+        "output_tokens": 967,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
       }
     }
   },
@@ -530,26 +530,12 @@
   {
     "title": "🟢 Tamil Nadu DA raised 60% to 63% — 16 lakh employees and pensioners benefit",
     "date": "October 31, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 854,
-        "output_tokens": 825,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Tamil Nadu sanctions 680 road projects under CMIUDM; Gateway of Chennai work to begin",
     "date": "October 30, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 1050,
-        "output_tokens": 938,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay distributes ₹21.34 cr to 1,06,704 CM Trophy winners; launches water sports academy and new scheme",
@@ -559,26 +545,12 @@
   {
     "title": "🟢 Cabinet approves Social Justice Survey Commission — retired judge to head panel",
     "date": "October 29, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 726,
-        "output_tokens": 758,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Cabinet approves Social Justice Survey Commission — retired judge to lead, report by March 2027",
     "date": "October 29, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 726,
-        "output_tokens": 758,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay inaugurates electrical labs at 30 ITIs; MoU signed for 40 more",
@@ -588,14 +560,7 @@
   {
     "title": "🟢 Govt. sanctions five Model Registration Hubs — ₹7.84 cr, jurisdiction-free property and marriage registration",
     "date": "October 28, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 771,
-        "output_tokens": 654,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Tamil Nadu reconstitutes State Board for Wildlife under Section 6(1), WPA 1972",
