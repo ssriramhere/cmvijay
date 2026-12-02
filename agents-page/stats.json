@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-01T09:57:32.605284+05:30",
-  "candidates_surfaced": 213,
+  "as_of": "2026-12-02T17:49:38.208430+05:30",
+  "candidates_surfaced": 219,
   "auto_verified": 44,
-  "auto_verified_pct": 21,
-  "escalated": 42,
-  "escalated_pct": 20,
+  "auto_verified_pct": 20,
+  "escalated": 45,
+  "escalated_pct": 21,
   "autonomous_commits": 44,
   "operator_edited": 0,
-  "skipped": 125,
-  "cost_this_month_usd": 10.67,
-  "cost_per_published_entry_usd": 0.24,
+  "skipped": 128,
+  "cost_this_month_usd": 11.02,
+  "cost_per_published_entry_usd": 0.25,
   "autonomous_commits_list": [
     {
       "sha": "c85a8e3",
@@ -343,6 +343,21 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece",
       "reasoning": "The article is well-sourced from The Hindu (a credible outlet) and corroborated by an earlier The Hindu article from October 25, 2026, confirming the same underlying facts (September letter to AAI on Cheyyur/Gummidipoondi pre-feasibility). T.V. Somanathan's role as Cabinet Secretary is independently"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-to-move-supreme-court-against-order-dismissing-his-plea-to-reject-election-petition-madras-hc-told/article71768216.ece",
+      "reasoning": "The article is well-sourced and corroborated by at least three independent outlets (The Hindu, Deccan Herald, Times of India, New Indian Express), with all key facts — judge, petitioner, constituency, date of HC order, counsel names — verified consistently. No site state contradictions or duplicates"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/free-saree-dhoti-scheme-tamil-nadu-government-planning-to-complete-production-by-month-end/article71765730.ece",
+      "reasoning": "The Hindu article is well-sourced and the 1.87 crore saree/dhoti production figure is corroborated by a prior Nov 6 The Hindu report quoting the Textiles Minister directly. However, escalation is warranted for two reasons: (1) the article contains an internal factual tension — the Ministry source cl"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece",
+      "reasoning": "The CMEHIS launch on Dec 1, 2026 is well-confirmed by three independent sources (The Hindu, New Indian Express, Times of India) with consistent facts — 38 lakh beneficiaries aged 70+, no income limit, 2,168 hospitals, G.O. dated Nov 16. However, escalation is warranted for two reasons: (1) The close"
     }
   ],
   "skipped_list": [
@@ -970,6 +985,21 @@
       "title": "",
       "url": "https://theprint.in/india/dmk-slams-tncc-chief-tagore-over-delimitation-row-accuses-him-of-betraying-alliance/3113004/",
       "skip_reason": "This article covers an intra-opposition political spat between the DMK (now in opposition after losing the 2026 Tamil Nadu Assembly election) and the TNCC chief Manickam Tagore over the delimitation r"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inspects-bronze-idols-repatriated-from-us-netherlands/article71768604.ece",
+      "skip_reason": "This is a ceremonial inspection event — CM Mr. Vijay viewing repatriated bronze idols at the Secretariat — with no underlying executive order, cabinet decision, scheme launch, or policy action by the "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-supported-delimitation-bill-to-evade-ed-cases-alleges-tamil-nadu-law-minister/article71768166.ece",
+      "skip_reason": "This article reports statements made by TVK ministers (C.T.R. Nirmal Kumar and Rajmohan) accusing the DMK of supporting the Delimitation Bill to evade ED cases. This is squarely factional/political rh"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/Vijayawada/no-tap-no-toilet-no-electricity-families-with-tamil-roots-left-behind-in-a-vijayawada-slum-for-60-years/article71761746.ece",
+      "skip_reason": "This article is about a slum in Vijayawada, Andhra Pradesh — a city governed by the Andhra Pradesh state government, not Tamil Nadu. The Tamil Nadu government led by CM Mr. Vijay has zero jurisdiction"
     }
   ],
   "recent_commits": [
@@ -1035,10 +1065,10 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-01T09:57:31.095115+05:30",
-    "candidates": 3,
+    "ts": "2026-12-02T17:49:36.629675+05:30",
+    "candidates": 6,
     "published": 0,
-    "escalated": 0,
+    "escalated": 3,
     "errors": 0
   }
 }
