@@ -1,5 +1,17 @@
 [
   {
+    "title": "🟢 CM Mr. Vijay departs for Norway to attend Nobel Peace Prize ceremony for Ms. Pillay",
+    "date": "December 7, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 990,
+        "output_tokens": 1015,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
     "title": "🟢 CM reviews rainfall deficit; issues six-point directive, allocates ₹13.26 cr for fodder",
     "date": "November 27, 2026",
     "reasoning": {

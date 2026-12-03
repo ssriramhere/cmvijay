@@ -1,17 +1,23 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-02T17:49:38.208430+05:30",
-  "candidates_surfaced": 219,
-  "auto_verified": 44,
+  "as_of": "2026-12-03T21:53:58.082051+05:30",
+  "candidates_surfaced": 222,
+  "auto_verified": 45,
   "auto_verified_pct": 20,
-  "escalated": 45,
+  "escalated": 46,
   "escalated_pct": 21,
-  "autonomous_commits": 44,
+  "autonomous_commits": 45,
   "operator_edited": 0,
   "skipped": 128,
-  "cost_this_month_usd": 11.02,
+  "cost_this_month_usd": 11.24,
   "cost_per_published_entry_usd": 0.25,
   "autonomous_commits_list": [
+    {
+      "sha": "5e00648",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay departs for Norway to attend Nobel Peace Prize ceremony for Ms. P",
+      "timestamp": "2026-12-03T16:23:53Z"
+    },
     {
       "sha": "c85a8e3",
       "prefix": "agent",
@@ -125,12 +131,6 @@
       "prefix": "agent",
       "title": "🟢 TN imposes stock limits on paddy, rice, and pulses; clearance deadline Novembe",
       "timestamp": "2026-11-13T20:53:11Z"
-    },
-    {
-      "sha": "828c17d",
-      "prefix": "agent",
-      "title": "🟢 CM orders ₹5.25 cr additional relief for 2018 Thoothukudi anti-Sterlite victim",
-      "timestamp": "2026-11-12T21:27:09Z"
     }
   ],
   "escalated_list": [
@@ -358,34 +358,14 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece",
       "reasoning": "The CMEHIS launch on Dec 1, 2026 is well-confirmed by three independent sources (The Hindu, New Indian Express, Times of India) with consistent facts — 38 lakh beneficiaries aged 70+, no income limit, 2,168 hospitals, G.O. dated Nov 16. However, escalation is warranted for two reasons: (1) The close"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-sexual-harassment-charges-by-woman-ias-officer-compilation/article71761071.ece",
+      "reasoning": "This is a well-corroborated, multi-source story (The Hindu, Times of India, NDTV, Indian Express, New Indian Express) about the arrest of TVK ruling-party MLA C. Arul Vignesh on sexual harassment charges filed by a woman IAS officer, with active Madras HC oversight as of Dec 3, 2026. It has clear go"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/aadhav-arjuna-calls-for-a-separate-flag-for-tamil-nadu/article71654104.ece",
-      "skip_reason": "This article reports a speech by Minister Aadhav Arjuna at a public event calling for a separate Tamil Nadu state flag — a political advocacy statement, not a governance action. No executive order, ca"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/bjp-leader-questions-vijays-silence-over-mekedatu-dam-issue/article71652851.ece",
-      "skip_reason": "This article is a BJP opposition press statement criticising CM Mr. Vijay for alleged 'silence' on the Mekedatu dam issue. However, the core factual premise of the article — that Mr. Vijay has been si"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tasmac-outlet-near-vaniyambadi-closed-after-prolonged-struggle/article71652707.ece",
-      "skip_reason": "This article reports the relocation of a single TASMAC outlet in Vijayapuram village (Tirupattur district) following a 14-year resident struggle. It is a hyper-local administrative action with no name"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-day-vijay-government-celebrates-november-1-dmk-says-july-18-is-the-right-date/article71653101.ece",
-      "skip_reason": "This article covers the Tamil Nadu Day celebration on November 1, 2026 — a symbolic/cultural event with CM Mr. Vijay's social media greetings and government-organised folk events. It does not report a"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/administrative-incompetence-characterises-tvks-reign-in-the-state-says-palaniswami/article71650235.ece",
-      "skip_reason": "This article reports an opposition speech by AIADMK general secretary Edappadi K. Palaniswami at a party rally in Maraimalai Nagar on October 31, 2026. The content is entirely political rhetoric — cri"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/murasu-cyclone-live-updates-on-november-2-2026-tamil-nadu-telangana-andhra-pradesh-odisha/article71654226.ece",
@@ -1000,9 +980,40 @@
       "title": "",
       "url": "https://www.thehindu.com/news/cities/Vijayawada/no-tap-no-toilet-no-electricity-families-with-tamil-roots-left-behind-in-a-vijayawada-slum-for-60-years/article71761746.ece",
       "skip_reason": "This article is about a slum in Vijayawada, Andhra Pradesh — a city governed by the Andhra Pradesh state government, not Tamil Nadu. The Tamil Nadu government led by CM Mr. Vijay has zero jurisdiction"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-chief-minister-distributes-welfare-assistance-to-persons-with-disabilities-at-thiran-thiruvizha/article71772817.ece",
+      "skip_reason": "The 'Thiran Thiruvizha' event is a well-sourced, real governance-adjacent activity confirmed by both The Hindu and Deccan Chronicle. However, it is primarily a ceremonial observance-day event (Interna"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/law-and-order-has-collapsed-in-tamil-nadu-under-tvk-rule-ttv-dhinakaran/article71772284.ece",
+      "skip_reason": "This article is an opposition political statement by AMMK's T.T.V. Dhinakaran accusing the TVK government of protecting the Kallakurichi MLA. The core 'protection' accusation is materially undercut by"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-to-visit-tiruvannamalai-district-on-december-4/article71769391.ece",
+      "skip_reason": "The article is a pre-visit itinerary piece published the day before the scheduled visit, not a confirmed governance delivery. The dominant content — a temple visit during Karthigai Deepam — is religio"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-not-enter-into-alliance-with-bjp-congress-udhayanidhi-stalin/article71770604.ece",
+      "skip_reason": "This article is an opposition political statement by Udhayanidhi Stalin (DMK) about alliance positioning and a critique of CM Mr. Vijay's silence on the Delimitation Bill. It contains no governance ac"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/crawling-economic-growth-cant-be-hailed-as-achievement-says-tn-bjp-chief/3116397/",
+      "skip_reason": "This article is a political opposition statement by TN BJP president Nainar Nagenthran criticising the TVK government's economic performance. It contains no governance action — no executive order, cab"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "5e00648",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay departs for Norway to attend Nobel Peace Prize ceremony for Ms. P",
+      "timestamp": "2026-12-03T16:23:53Z"
+    },
     {
       "sha": "c85a8e3",
       "prefix": "agent",
@@ -1056,19 +1067,13 @@
       "prefix": "agent",
       "title": "🟢 CM Mr. Vijay meets Renault Group CEO, urges expanded Tamil Nadu investment",
       "timestamp": "2026-11-19T22:02:42Z"
-    },
-    {
-      "sha": "7fd07a5",
-      "prefix": "agent",
-      "title": "🟢 CM inaugurates ₹174.97 cr Chennai civic projects; Amazon-funded modular STP at",
-      "timestamp": "2026-11-18T21:49:20Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-02T17:49:36.629675+05:30",
-    "candidates": 6,
-    "published": 0,
-    "escalated": 3,
-    "errors": 0
+    "ts": "2026-12-03T21:53:54.271211+05:30",
+    "candidates": 8,
+    "published": 1,
+    "escalated": 1,
+    "errors": 1
   }
 }
