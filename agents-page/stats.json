@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-03T21:53:58.082051+05:30",
-  "candidates_surfaced": 222,
-  "auto_verified": 45,
-  "auto_verified_pct": 20,
-  "escalated": 46,
-  "escalated_pct": 21,
-  "autonomous_commits": 45,
+  "as_of": "2026-12-05T03:20:11.393615+05:30",
+  "candidates_surfaced": 201,
+  "auto_verified": 39,
+  "auto_verified_pct": 19,
+  "escalated": 44,
+  "escalated_pct": 22,
+  "autonomous_commits": 39,
   "operator_edited": 0,
-  "skipped": 128,
-  "cost_this_month_usd": 11.24,
-  "cost_per_published_entry_usd": 0.25,
+  "skipped": 115,
+  "cost_this_month_usd": 10.34,
+  "cost_per_published_entry_usd": 0.27,
   "autonomous_commits_list": [
     {
       "sha": "5e00648",
@@ -134,21 +134,6 @@
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tmjk-leader-alleges-confinement-in-room-at-collectorate-during-cms-visit-to-pudukottai/article71656954.ece",
-      "reasoning": "The CM's Pudukottai visit on November 2, 2026 is well-corroborated across multiple outlets (The Hindu, The Print, Times Now). K.M. Shariff's identity as a TVK-affiliated candidate from Pudukottai is confirmed via MyNeta. However, the core confinement allegation is single-source — only The Hindu has "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-permits-six-shows-a-day-for-new-tamil-films-for-a-week-from-release-date/article71660886.ece",
-      "reasoning": "The article describes a genuine executive regulatory action — an amendment to the Tamil Nadu Cinemas (Regulation) Rules, 1957 — directing theatres to screen up to six shows per day for newly released Tamil films for one week from release, up from the prior five-show limit established in May 2026. Th"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/queues-and-chaos-at-tasmac-outlets-as-10-price-hike-bottle-buyback-scheme-trigger-confusion/article71657895.ece",
-      "reasoning": "The core facts are well-verified across multiple whitelisted sources (The Hindu, New Indian Express, NDTV, The Federal): TASMAC added a ₹10 environment cess to all liquor MRPs from November 1, 2026, announced by Prohibition & Excise Minister K. Vignesh. The implementation chaos (shop closures on Nov"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-virtually-inaugurates-completed-projects-across-tamil-nadu/article71665117.ece",
@@ -363,79 +348,14 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-sexual-harassment-charges-by-woman-ias-officer-compilation/article71761071.ece",
       "reasoning": "This is a well-corroborated, multi-source story (The Hindu, Times of India, NDTV, Indian Express, New Indian Express) about the arrest of TVK ruling-party MLA C. Arul Vignesh on sexual harassment charges filed by a woman IAS officer, with active Madras HC oversight as of Dec 3, 2026. It has clear go"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mlas-bail-petition-rejected/article71773261.ece",
+      "reasoning": "The core facts are well-verified across two whitelisted sources (The Hindu and New Indian Express): TVK MLA C. Arul Vignesh was arrested on November 27, 2026 for allegedly harassing a woman IAS/district officer, and his bail petition was dismissed on December 4, 2026 by the Kallakurichi Principal Di"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/murasu-cyclone-live-updates-on-november-2-2026-tamil-nadu-telangana-andhra-pradesh-odisha/article71654226.ece",
-      "skip_reason": "The candidate article is a multi-state live-blog covering Cyclone Murasu's landfall in Andhra Pradesh, with CM Naidu (not CM Mr. Vijay) as the primary actor. The article's headline and summary are squ"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/police-must-serve-the-state-which-endures-and-not-the-party-in-government-which-changes-madras-high-court/article71657148.ece",
-      "skip_reason": "This is a Madras High Court ruling on an anticipatory bail application for a DMK councillor who abused CM Mr. Vijay — it is primarily a judicial observation about police conduct and free speech, not a"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/citing-gst-revenue-decline-stalin-says-tamil-nadu-is-doomed-under-tvk-government/article71656436.ece",
-      "skip_reason": "This article reports an opposition social media statement by DMK president M.K. Stalin criticising the TVK government — it is political factional commentary, not a governance action. The underlying fa"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/cyclone-murasu-full-list-of-flights-cancelled-and-affected/article71655519.ece",
-      "skip_reason": "This article reports flight cancellations at Chennai, Visakhapatnam, and Vijayawada airports due to Cyclone Murasu — a natural disaster logistics story. While the cyclone and cancellations are factual"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/sc-issues-notice-to-tn-on-bail-plea-of-accused-in-palani-math-land-fraud-case/article71655771.ece",
-      "skip_reason": "This article reports a Supreme Court procedural step — issuing notice to the Tamil Nadu government on an accused's bail plea in the Palani math land fraud case. While the case involves CB-CID (a state"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/jolt-to-aap-as-3-rebel-leaders-join-bjp-ahead-of-2027-punjab-polls/3088022/",
-      "skip_reason": "This article covers AAP leaders defecting to BJP ahead of the 2027 Punjab state elections — a national/Punjab political development with zero connection to Tamil Nadu governance or CM Mr. Vijay (TVK)."
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/suspended-aap-mla-kunwar-vijay-pratap-resigns-as-member-of-punjab-assembly/3087947/",
-      "skip_reason": "This article concerns the resignation of a Punjab Vidhan Sabha MLA (Kunwar Vijay Pratap Singh, AAP) from the Punjab state legislature — a completely different state and a completely different politica"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-criticises-tvk-regime-for-being-lethargic-in-handling-onion-procurement/article71662128.ece",
-      "skip_reason": "This article is an opposition political statement — AIADMK general secretary Edappadi K. Palaniswami criticising the TVK government via a social media post. It contains no governance action, no execut"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tasmac-staff-struggle-with-bottle-buyback-scheme-despite-returning-to-work/article71662377.ece",
-      "skip_reason": "This article is an operational/implementation-difficulty report — TASMAC salesmen complaining about POS glitches, QR-code stickering burdens, and the mechanics of the bottle return queue. While the un"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/three-including-drivers-injured-after-omnibus-hits-lorry-on-chennai-bengaluru-highway-in-vellore/article71659619.ece",
-      "skip_reason": "This article reports a routine road traffic accident on NH 48 near Vellore in which an omnibus collided with a lorry carrying empty TASMAC bottles, injuring three people. There is no governance action"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/pushpavanam-kuppusamy-appointed-chairman-of-tamil-nadu-eyal-isai-nataka-mandram-calls-on-cm-vijay/article71550988.ece",
-      "skip_reason": "This article describes a courtesy call by Pushpavanam Kuppusamy on CM Mr. Vijay on October 6, 2026 — nearly a month before the article's publication date of November 3, 2026. The appointment itself is"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/bjp-questions-minister-rajmohan-claim-of-bribery-for-tamil-nadu-eyal-isai-nataka-mandram-chairman-post/article71660171.ece",
-      "skip_reason": "This article is a BJP opposition press statement questioning why Minister Rajmohan did not file a formal complaint after disclosing a ₹5 crore bribe offer. It contains no governance action — no execut"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-permits-dmdk-leader-vijaya-prabhakaran-to-withdraw-election-petition-against-manickam-tagore/article71660240.ece",
-      "skip_reason": "This court ruling concerns a DMDK opposition leader withdrawing a 2024 Lok Sabha election petition against a Congress MP (Manickam Tagore, Virudhunagar). CM Mr. Vijay's TVK government and the Tamil Na"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/tasmac-workers-shut-shops-in-namakkal-salem/article71656053.ece",
-      "skip_reason": "This article reports a localised labour action — TASMAC workers shutting outlets in Namakkal and Salem on 2026-11-02 to protest a new Environmental and Social Welfare Cess — along with two customer-on"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-dubs-tvk-government-a-circus-controlled-by-corporate-interests/article71666669.ece",
@@ -1005,6 +925,11 @@
       "title": "",
       "url": "https://theprint.in/india/crawling-economic-growth-cant-be-hailed-as-achievement-says-tn-bjp-chief/3116397/",
       "skip_reason": "This article is a political opposition statement by TN BJP president Nainar Nagenthran criticising the TVK government's economic performance. It contains no governance action — no executive order, cab"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/explained-what-is-the-kurian-joseph-committee-report-that-rahul-gandhi-used-to-target-dmk/article71776185.ece",
+      "skip_reason": "This article is a political explainer triggered by Rahul Gandhi's press conference targeting the DMK over its delimitation bill vote — its primary frame is Congress-DMK alliance friction, not a TVK go"
     }
   ],
   "recent_commits": [
@@ -1070,10 +995,10 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-03T21:53:54.271211+05:30",
-    "candidates": 8,
-    "published": 1,
+    "ts": "2026-12-05T03:20:09.444891+05:30",
+    "candidates": 2,
+    "published": 0,
     "escalated": 1,
-    "errors": 1
+    "errors": 0
   }
 }

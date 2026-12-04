@@ -434,74 +434,32 @@
   {
     "title": "🟢 Tamil Nadu releases three-year BESS Policy — 2,500 MW/10,000 MWh procurement target set",
     "date": "November 3, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 776,
-        "output_tokens": 811,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay links 9,000 Erode SHGs to ₹1,110 cr bank credit under state-wide ₹3,000 cr programme",
     "date": "November 3, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 881,
-        "output_tokens": 712,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM constitutes high-level committee to review prison security after Theni jailbreak",
     "date": "November 2, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 826,
-        "output_tokens": 669,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay inaugurates ₹23.25 cr Pudukottai bus stand; distributes ₹62.73 cr welfare assistance",
     "date": "November 2, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 846,
-        "output_tokens": 660,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 TASMAC to install Reverse Vending Machines at all 4,048 outlets; ₹10/bottle refund announced",
     "date": "November 2, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 738,
-        "output_tokens": 597,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 TASMAC adds ₹10 environment cess to all liquor MRPs; ₹10 refund on bottle return",
     "date": "November 1, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 1107,
-        "output_tokens": 967,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 TASMAC bottle buyback scheme takes effect — ₹10 cess, worker strike, ~245 supervisors suspended",
@@ -577,14 +535,7 @@
   {
     "title": "🟢 Tamil Nadu reconstitutes State Board for Wildlife under Section 6(1), WPA 1972",
     "date": "October 28, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 924,
-        "output_tokens": 813,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay orders Deepavali bonus and ex gratia for 2.60 lakh PSU workers — ₹367.20 cr outlay",
