@@ -1,15 +1,15 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-05T03:20:11.393615+05:30",
-  "candidates_surfaced": 201,
-  "auto_verified": 39,
+  "as_of": "2026-12-06T03:13:17.205342+05:30",
+  "candidates_surfaced": 195,
+  "auto_verified": 37,
   "auto_verified_pct": 19,
-  "escalated": 44,
-  "escalated_pct": 22,
-  "autonomous_commits": 39,
+  "escalated": 41,
+  "escalated_pct": 21,
+  "autonomous_commits": 37,
   "operator_edited": 0,
-  "skipped": 115,
-  "cost_this_month_usd": 10.34,
+  "skipped": 114,
+  "cost_this_month_usd": 9.98,
   "cost_per_published_entry_usd": 0.27,
   "autonomous_commits_list": [
     {
@@ -134,21 +134,6 @@
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-virtually-inaugurates-completed-projects-across-tamil-nadu/article71665117.ece",
-      "reasoning": "The article is well-sourced and corroborated by at least two independent outlets (The Hindu and DTNext), with all key figures — ₹1,003.97 crore for 643 TNHB tenements, ₹17.56 crore for 125 Karur units, ₹709.5/tonne sugarcane incentive disbursement of ₹603.33 crore to ~85,000 farmers, and two TANSIDC"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/why-are-tasmac-staff-opposing-the-liquor-bottle-buyback-scheme-in-tamil-nadu-explained/article71663992.ece",
-      "reasoning": "The core facts are well-corroborated across two credible outlets (The Hindu and New Indian Express), with a named minister (K. Vignesh) on record. The scheme launch itself (₹10 environment cess embedded in MRP from November 1, 2026, with ₹10 refund on bottle return) is a genuine governance action. H"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-urges-pm-modi-to-take-steps-to-set-up-supreme-court-bench-in-chennai/article71664956.ece",
-      "reasoning": "The event is well-corroborated across five independent outlets (The Hindu, NIE, The Print, NDTV, ANI) and all key facts — the letter, the 1980 origin of the demand, the 2007 Full Court resolution, Article 130 citation — are consistent across sources. However, the action is a formal letter of advocac"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/death-of-chennai-fishermen-cm-vijay-announces-compensation/article71670922.ece",
@@ -356,16 +341,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-dubs-tvk-government-a-circus-controlled-by-corporate-interests/article71666669.ece",
-      "skip_reason": "This article reports a speech by DMK president M.K. Stalin at a Dravidar Kazhagam felicitation ceremony in Coimbatore, in which he criticises the TVK government using rhetorical language ('circus', 'c"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-felicitates-toppers-of-classes-10-12/article71665357.ece",
-      "skip_reason": "This is a TVK party felicitation event, not a government executive action. Mr. Vijay himself explicitly stated he attended 'not in his capacity as the Chief Minister but as their elder brother.' The e"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/opposition-trying-to-destabilise-tvk-led-government-says-manickam-tagore/article71670045.ece",
@@ -930,6 +905,11 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/explained-what-is-the-kurian-joseph-committee-report-that-rahul-gandhi-used-to-target-dmk/article71776185.ece",
       "skip_reason": "This article is a political explainer triggered by Rahul Gandhi's press conference targeting the DMK over its delimitation bill vote — its primary frame is Congress-DMK alliance friction, not a TVK go"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
+      "skip_reason": "This article covers a procedural court filing by two accused IAS officers seeking document disclosure from DVAC — it is a defensive legal manoeuvre by the accused, not a governance action by the CM Vi"
     }
   ],
   "recent_commits": [
@@ -995,10 +975,10 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-05T03:20:09.444891+05:30",
-    "candidates": 2,
+    "ts": "2026-12-06T03:13:15.351667+05:30",
+    "candidates": 1,
     "published": 0,
-    "escalated": 1,
+    "escalated": 0,
     "errors": 0
   }
 }
