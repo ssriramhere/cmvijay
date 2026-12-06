@@ -410,14 +410,7 @@
   {
     "title": "🟢 CM Mr. Vijay begins using renovated 'Pamani Illam' bungalow as camp office",
     "date": "November 5, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 663,
-        "output_tokens": 629,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟨 CM Mr. Vijay urges Centre's task force to scrap NEET, back Class XII admissions",
