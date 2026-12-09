@@ -1,17 +1,29 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-08T08:54:09.046426+05:30",
-  "candidates_surfaced": 183,
-  "auto_verified": 32,
-  "auto_verified_pct": 17,
-  "escalated": 38,
+  "as_of": "2026-12-09T06:08:10.243610+05:30",
+  "candidates_surfaced": 192,
+  "auto_verified": 34,
+  "auto_verified_pct": 18,
+  "escalated": 40,
   "escalated_pct": 21,
-  "autonomous_commits": 32,
+  "autonomous_commits": 34,
   "operator_edited": 0,
-  "skipped": 110,
-  "cost_this_month_usd": 9.18,
-  "cost_per_published_entry_usd": 0.29,
+  "skipped": 115,
+  "cost_this_month_usd": 9.62,
+  "cost_per_published_entry_usd": 0.28,
   "autonomous_commits_list": [
+    {
+      "sha": "963df61",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay inspects Cheyyar SIPCOT SEZ — 55+ firms, 33,700 workers reviewed",
+      "timestamp": "2026-12-09T00:38:07Z"
+    },
+    {
+      "sha": "2d65a6f",
+      "prefix": "agent",
+      "title": "🟨 Minister Aadhav Arjuna seeks time till February on 18-village Tiruvannamalai m",
+      "timestamp": "2026-12-09T00:38:05Z"
+    },
     {
       "sha": "5e00648",
       "prefix": "agent",
@@ -119,18 +131,6 @@
       "prefix": "agent",
       "title": "🟢 G.O. raises guest lecturer honoraria by ₹5,000 across Tamil Nadu government co",
       "timestamp": "2026-11-13T20:53:12Z"
-    },
-    {
-      "sha": "d8ce67f",
-      "prefix": "agent",
-      "title": "🟢 CM chairs NE monsoon fishermen safety review; Coast Guard and Navy on standby",
-      "timestamp": "2026-11-13T20:53:11Z"
-    },
-    {
-      "sha": "9841d0a",
-      "prefix": "agent",
-      "title": "🟢 TN imposes stock limits on paddy, rice, and pulses; clearance deadline Novembe",
-      "timestamp": "2026-11-13T20:53:11Z"
     }
   ],
   "escalated_list": [
@@ -323,6 +323,16 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/why-didnt-you-register-fir-against-deputy-speaker-madras-high-court-asks-tiruchi-police/article71786092.ece",
       "reasoning": "The core facts are well-verified across four independent outlets (The Hindu, DT Next, Deccan Chronicle, ETV Bharat): on December 7, 2026, Justice V. Lakshminarayanan of the Madras High Court questioned Tiruchi police for closing a complaint against Deputy Speaker M. Ravisankar (TVK MLA) without regi"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-reaches-oslo-to-attend-nobel-peace-prize-ceremony/article71792219.ece",
+      "reasoning": "The core facts are well-verified: Navi Pillay is confirmed as the 2026 Nobel Peace Prize winner (nobelprize.org, Reuters, AP), her Tamil Indian origin is confirmed (Wikipedia, PTI), and CM Vijay's Oslo arrival is corroborated by The Print (PTI wire) and Rediff. However, the candidate article frames "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-reaches-oslo-to-attend-nobel-peace-prize-ceremony/article71792172.ece",
+      "reasoning": "The event is real, well-sourced across multiple outlets (The Hindu, Deccan Herald, Rediff), and the Nobel laureate (Navi Pillay) is confirmed by nobelpeaceprize.org. However, the candidate article contains a hard internal date contradiction: it states Mr. Vijay 'departed from Chennai airport late on"
     }
   ],
   "skipped_list": [
@@ -875,9 +885,46 @@
       "title": "",
       "url": "https://theprint.in/india/tn-cm-vijay-to-leave-for-oslo-to-take-part-in-nobel-peace-prize-event/3119713/",
       "skip_reason": "This article covers CM Mr. Vijay's attendance at the 2026 Nobel Peace Prize ceremony in Oslo as a ceremonial guest — an invitation extended in recognition of Tamil Nadu's cultural connection to laurea"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-seeks-tn-assembly-session-to-ratify-constitution-132nd-amendment-bill/article71791893.ece",
+      "skip_reason": "This article reports an opposition leader's (AIADMK's Palaniswami) press statement demanding the Tamil Nadu government convene an Assembly session — it is not a governance action by CM Mr. Vijay or th"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-nainar-nagenthran-accuses-tvk-government-of-inaction-over-death-threats/article71790883.ece",
+      "skip_reason": "This article documents a BJP opposition leader (Nainar Nagenthran) issuing a press statement accusing the TVK government of inaction — it contains no governance action, executive order, cabinet decisi"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-dreaming-of-bringing-down-tvk-led-government-says-minister-viswanathan/article71776575.ece",
+      "skip_reason": "This article is a political statement by Higher Education Minister P. Viswanathan (Congress) accusing the DMK of plotting to bring down the TVK-led government, and making claims about Congress's role "
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/cong-has-become-tvks-spokesperson-says-dmk-leader-elangovan/3120817/",
+      "skip_reason": "This article is entirely about intra-alliance political friction between DMK and Congress (TNCC), specifically a verbal spat between DMK's TKS Elangovan and TNCC president Manickam Tagore. There is no"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/vijayendra-accuses-ktaka-govt-of-conspiracy-to-disrupt-session-divert-attention-from-drought/3120814/",
+      "skip_reason": "This article is entirely about Karnataka state politics — BJP Karnataka president B Y Vijayendra accusing the Karnataka Congress government of disrupting the winter legislative session in Belagavi. It"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "963df61",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay inspects Cheyyar SIPCOT SEZ — 55+ firms, 33,700 workers reviewed",
+      "timestamp": "2026-12-09T00:38:07Z"
+    },
+    {
+      "sha": "2d65a6f",
+      "prefix": "agent",
+      "title": "🟨 Minister Aadhav Arjuna seeks time till February on 18-village Tiruvannamalai m",
+      "timestamp": "2026-12-09T00:38:05Z"
+    },
     {
       "sha": "5e00648",
       "prefix": "agent",
@@ -925,24 +972,12 @@
       "prefix": "agent",
       "title": "🟢 TASMAC mandates digital-only payment for liquor purchases above ₹1,000",
       "timestamp": "2026-11-22T20:37:36Z"
-    },
-    {
-      "sha": "967c882",
-      "prefix": "agent",
-      "title": "🟢 State sanctions ₹386.91 cr for 1,604 urban infrastructure projects under CMIUD",
-      "timestamp": "2026-11-21T20:23:25Z"
-    },
-    {
-      "sha": "9d6e416",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay meets Renault Group CEO, urges expanded Tamil Nadu investment",
-      "timestamp": "2026-11-19T22:02:42Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-08T08:54:07.229806+05:30",
-    "candidates": 6,
-    "published": 0,
+    "ts": "2026-12-09T06:08:07.029242+05:30",
+    "candidates": 9,
+    "published": 2,
     "escalated": 2,
     "errors": 0
   }

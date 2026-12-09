@@ -1,5 +1,17 @@
 [
   {
+    "title": "🟨 Minister Aadhav Arjuna seeks time till February on 18-village Tiruvannamalai merger",
+    "date": "December 8, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 748,
+        "output_tokens": 705,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
     "title": "🟢 CM Mr. Vijay departs for Norway to attend Nobel Peace Prize ceremony for Ms. Pillay",
     "date": "December 7, 2026",
     "reasoning": {
@@ -8,6 +20,18 @@
         "output_tokens": 1015,
         "cache_read_tokens": 0,
         "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
+    "title": "🟢 CM Mr. Vijay inspects Cheyyar SIPCOT SEZ — 55+ firms, 33,700 workers reviewed",
+    "date": "December 4, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 782,
+        "output_tokens": 905,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
       }
     }
   },
