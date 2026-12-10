@@ -1,17 +1,23 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-09T06:08:10.243610+05:30",
-  "candidates_surfaced": 192,
-  "auto_verified": 34,
+  "as_of": "2026-12-10T10:25:11.818762+05:30",
+  "candidates_surfaced": 196,
+  "auto_verified": 35,
   "auto_verified_pct": 18,
   "escalated": 40,
-  "escalated_pct": 21,
-  "autonomous_commits": 34,
+  "escalated_pct": 20,
+  "autonomous_commits": 35,
   "operator_edited": 0,
-  "skipped": 115,
-  "cost_this_month_usd": 9.62,
+  "skipped": 118,
+  "cost_this_month_usd": 9.75,
   "cost_per_published_entry_usd": 0.28,
   "autonomous_commits_list": [
+    {
+      "sha": "2f2401f",
+      "prefix": "agent",
+      "title": "✅ Pongal 2027 free dhotis and sarees: 50% of 1.77 crore units produced, Minister",
+      "timestamp": "2026-12-10T04:55:08Z"
+    },
     {
       "sha": "963df61",
       "prefix": "agent",
@@ -125,12 +131,6 @@
       "prefix": "agent",
       "title": "🟢 TNIPC holds first meeting — 112 MoUs, ₹1.14 lakh crore proposed, 74% implement",
       "timestamp": "2026-11-15T19:36:49Z"
-    },
-    {
-      "sha": "c008e8a",
-      "prefix": "agent",
-      "title": "🟢 G.O. raises guest lecturer honoraria by ₹5,000 across Tamil Nadu government co",
-      "timestamp": "2026-11-13T20:53:12Z"
     }
   ],
   "escalated_list": [
@@ -910,9 +910,30 @@
       "title": "",
       "url": "https://theprint.in/india/vijayendra-accuses-ktaka-govt-of-conspiracy-to-disrupt-session-divert-attention-from-drought/3120814/",
       "skip_reason": "This article is entirely about Karnataka state politics — BJP Karnataka president B Y Vijayendra accusing the Karnataka Congress government of disrupting the winter legislative session in Belagavi. It"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/annamalai-questions-outcome-of-chief-minister-vijays-norway-visit/article71794823.ece",
+      "skip_reason": "This article is an opposition political statement by BJP leader K. Annamalai criticising CM Mr. Vijay's Norway visit and raising general governance concerns (Gingee girl disappearance, Vandalur zoo ti"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-general-secretary-should-have-been-expelled-first-says-minister-sengottaiyan/article71794733.ece",
+      "skip_reason": "This article covers intra-AIADMK factional politics — specifically, Minister Sengottaiyan commenting on the opposition party's internal expulsions of its own functionaries (Viswanathan and Velumani). "
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/vijayendra-slams-ktaka-govt-for-political-theatrics-demands-relief-for-drought-hit-farmers/3121935/",
+      "skip_reason": "This article is entirely about Karnataka state politics — specifically BJP Karnataka president B Y Vijayendra criticising the Karnataka Congress government over drought relief and the Belagavi winter "
     }
   ],
   "recent_commits": [
+    {
+      "sha": "2f2401f",
+      "prefix": "agent",
+      "title": "✅ Pongal 2027 free dhotis and sarees: 50% of 1.77 crore units produced, Minister",
+      "timestamp": "2026-12-10T04:55:08Z"
+    },
     {
       "sha": "963df61",
       "prefix": "agent",
@@ -966,19 +987,13 @@
       "prefix": "agent",
       "title": "⚖️ Election petitions filed at Madras HC challenging two TVK bypoll wins",
       "timestamp": "2026-11-24T01:35:43Z"
-    },
-    {
-      "sha": "a375ba7",
-      "prefix": "agent",
-      "title": "🟢 TASMAC mandates digital-only payment for liquor purchases above ₹1,000",
-      "timestamp": "2026-11-22T20:37:36Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-09T06:08:07.029242+05:30",
-    "candidates": 9,
-    "published": 2,
-    "escalated": 2,
+    "ts": "2026-12-10T10:25:08.500217+05:30",
+    "candidates": 4,
+    "published": 1,
+    "escalated": 0,
     "errors": 0
   }
 }
