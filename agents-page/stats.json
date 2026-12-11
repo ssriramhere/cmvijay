@@ -1,15 +1,15 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-10T10:25:11.818762+05:30",
-  "candidates_surfaced": 196,
-  "auto_verified": 35,
-  "auto_verified_pct": 18,
-  "escalated": 40,
+  "as_of": "2026-12-11T12:29:05.274254+05:30",
+  "candidates_surfaced": 195,
+  "auto_verified": 34,
+  "auto_verified_pct": 17,
+  "escalated": 39,
   "escalated_pct": 20,
-  "autonomous_commits": 35,
+  "autonomous_commits": 34,
   "operator_edited": 0,
-  "skipped": 118,
-  "cost_this_month_usd": 9.75,
+  "skipped": 119,
+  "cost_this_month_usd": 9.61,
   "cost_per_published_entry_usd": 0.28,
   "autonomous_commits_list": [
     {
@@ -134,11 +134,6 @@
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tasmac-liquor-price-hike-association-of-recreation-clubs-star-hotels-challenges-empty-bottle-buyback-scheme-in-tamil-nadu/article71681587.ece",
-      "reasoning": "The core facts are well-verified across multiple whitelisted sources: the ₹10 environmental and social welfare cess folded into TASMAC MRP from November 1, 2026 is confirmed by The Hindu and New Indian Express (Oct 31, 2026), and the Madras High Court writ petition by the FL2/FL3 Hotel Association i"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/1401-crore-earmarked-for-6157-multi-storey-housing-flats-in-chennai-tamil-nadu-cm-vijay/article71693216.ece",
@@ -336,26 +331,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/six-months-into-its-rule-tvk-led-government-enjoys-public-goodwill-despite-concerns-about-it-being-directionless/article71683549.ece",
-      "skip_reason": "This is a retrospective journalistic analysis piece marking the TVK government's six-month anniversary, authored by T. Ramakrishnan of The Hindu. It contains no new governance action, executive order,"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tasmacs-deepavali-sales-touch-441-crore-amid-pos-machine-glitches/article71683625.ece",
-      "skip_reason": "This article reports TASMAC's Deepavali 2026 liquor sales figures (₹441.38 crore over two days) and notes POS machine glitches. While the figures are well-corroborated across multiple outlets (The Hin"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-ammk-leaders-lash-out-at-cm-vijay-over-deepavali-day-murders-across-tamil-nadu/article71682025.ece",
-      "skip_reason": "This article is entirely about opposition political statements — AIADMK's Edappadi K. Palaniswami and AMMK's T.T.V. Dhinakaran criticising CM Mr. Vijay on social media over Deepavali-day law and order"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/how-actor-vijay-won-a-case-challenging-land-allotted-to-him-by-tamil-nadu-housing-board/article71681787.ece",
-      "skip_reason": "This article concerns a personal legal matter involving CM Mr. Vijay's pre-political land allotment (2008) and a court challenge filed in 2009 — well before his governance role. The Madras High Court "
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-dhinakaran-demand-probe-into-tvk-kallakurichi-mlas-alleged-harassment-of-collector/article71685627.ece",
@@ -925,6 +900,31 @@
       "title": "",
       "url": "https://theprint.in/india/vijayendra-slams-ktaka-govt-for-political-theatrics-demands-relief-for-drought-hit-farmers/3121935/",
       "skip_reason": "This article is entirely about Karnataka state politics — specifically BJP Karnataka president B Y Vijayendra criticising the Karnataka Congress government over drought relief and the Belagavi winter "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/leaders-who-do-not-draw-crowds-do-not-need-barricades-minister-sengottaiyan/article71799152.ece",
+      "skip_reason": "The article is entirely composed of political rhetoric and factional point-scoring. Minister Sengottaiyan's remarks about barricades and crowd sizes are a direct rebuttal to opposition leader Palanisw"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/plea-seeks-inquiry-into-presence-of-schoolchildren-during-cm-vijays-visit-to-tiruvannamalai/article71795221.ece",
+      "skip_reason": "This article reports a sub-application filing by a DMK-affiliated advocate/GCC councillor before the Madras High Court, seeking an inquiry into schoolchildren allegedly being made to raise TVK slogans"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-criticises-tvk-government-dmk-over-thirupparankundram-issue/article71799535.ece",
+      "skip_reason": "This article is solely about BJP leader K. Annamalai posting social media criticism of the TVK government and DMK over the Thirupparankundram/Karthigai Deepam dispute. There is no governance action, e"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-govt-already-facing-anti-incumbency-sentimentnainar-nagenthran/article71799047.ece",
+      "skip_reason": "This article is a press statement by Tamil Nadu BJP president Nainar Nagenthran criticising the TVK government over anti-incumbency sentiment, law-and-order incidents, a missing child case, water supp"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/nabin-to-launch-booth-vijay-sankalp-abhiyan-visit-kainchi-dham-during-2-day-uttarakhand-visit/3123024/",
+      "skip_reason": "This article is entirely out of scope for cmvijay.ai. It concerns BJP national president Nitin Nabin's two-day organisational visit to Uttarakhand to launch a booth-level election campaign ('Booth Vij"
     }
   ],
   "recent_commits": [
@@ -990,9 +990,9 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-10T10:25:08.500217+05:30",
-    "candidates": 4,
-    "published": 1,
+    "ts": "2026-12-11T12:29:03.811858+05:30",
+    "candidates": 5,
+    "published": 0,
     "escalated": 0,
     "errors": 0
   }
