@@ -326,38 +326,17 @@
   {
     "title": "🟢 School Education Minister announces procurement committee, DVAC inquiry into library book scam",
     "date": "November 10, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 722,
-        "output_tokens": 657,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay launches 'Eri' portal for online NOC applications on waterbody restoration",
     "date": "November 10, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 696,
-        "output_tokens": 685,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🔵 Speaker opens fresh disqualification inquiry into four ex-AIADMK MLAs who joined TVK",
     "date": "November 10, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 1060,
-        "output_tokens": 1087,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Minister Rajmohan announces procurement committee after library book scam surfaces",
@@ -456,14 +435,7 @@
   {
     "title": "🟢 TASMAC enforces three-year transfer norm across all 38 districts, effective November 1",
     "date": "November 1, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 800,
-        "output_tokens": 665,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 TASMAC mandates 3-year tenure cap for shop staff; A/B/C classification sets minimum headcounts",

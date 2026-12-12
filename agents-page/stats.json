@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-11T12:29:05.274254+05:30",
-  "candidates_surfaced": 195,
-  "auto_verified": 34,
-  "auto_verified_pct": 17,
+  "as_of": "2026-12-12T12:25:52.132755+05:30",
+  "candidates_surfaced": 187,
+  "auto_verified": 30,
+  "auto_verified_pct": 16,
   "escalated": 39,
-  "escalated_pct": 20,
-  "autonomous_commits": 34,
+  "escalated_pct": 21,
+  "autonomous_commits": 30,
   "operator_edited": 0,
-  "skipped": 119,
-  "cost_this_month_usd": 9.61,
-  "cost_per_published_entry_usd": 0.28,
+  "skipped": 115,
+  "cost_this_month_usd": 9.21,
+  "cost_per_published_entry_usd": 0.31,
   "autonomous_commits_list": [
     {
       "sha": "2f2401f",
@@ -331,31 +331,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-dhinakaran-demand-probe-into-tvk-kallakurichi-mlas-alleged-harassment-of-collector/article71685627.ece",
-      "skip_reason": "This article reports opposition leaders (Palaniswami and Dhinakaran) making social media demands for a probe into a TVK MLA's alleged misconduct — a political reaction, not a governance action. No exe"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-bjp-chief-nainar-nagenthran-demands-cm-vijays-resignation-over-law-and-order/article71685529.ece",
-      "skip_reason": "This article reports a BJP opposition leader (Nainar Nagenthran) demanding CM Mr. Vijay's resignation via a social media post — a classic political/factional statement with no governance action, execu"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-mp-jagathrakshakan-son-sundeep-anand-of-tvk-move-madras-high-court-over-16112-crore-fema-case/article71685047.ece",
-      "skip_reason": "This article covers a legal challenge filed by DMK MP Jagathrakshakan, his son (a TVK member), and daughter against ED property seizures under FEMA. While the TVK connection (Sundeep Anand) is politic"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/private-bus-gutted-in-fire-after-rear-tyre-bursts-in-andhra-35-escape-unhurt/3094860/",
-      "skip_reason": "The article reports a private bus fire in Prakasam district, Andhra Pradesh — a different state entirely. It has no connection to the Tamil Nadu government, CM Mr. Vijay, or TVK governance. It is a ro"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/ktaka-govt-spent-rs-473-crore-on-ads-in-3-years-neglecting-development-vijayendra/3094856/",
-      "skip_reason": "This article is entirely about Karnataka state politics — specifically, BJP Karnataka President B Y Vijayendra criticizing the Karnataka Congress government's advertisement expenditure. It has no conn"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-urges-tvk-mlas-to-stay-united-prioritise-public-grievances-avoid-controversies/article71690581.ece",
@@ -925,6 +900,11 @@
       "title": "",
       "url": "https://theprint.in/india/nabin-to-launch-booth-vijay-sankalp-abhiyan-visit-kainchi-dham-during-2-day-uttarakhand-visit/3123024/",
       "skip_reason": "This article is entirely out of scope for cmvijay.ai. It concerns BJP national president Nitin Nabin's two-day organisational visit to Uttarakhand to launch a booth-level election campaign ('Booth Vij"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/nagenthran-questions-presence-of-certain-individuals-in-vijays-norway-delegation/article71803663.ece",
+      "skip_reason": "This article covers a BJP opposition leader (Nainar Nagenthran) raising political questions via a social media post about the composition of CM Mr. Vijay's Norway delegation. It is factional/political"
     }
   ],
   "recent_commits": [
@@ -990,8 +970,8 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-11T12:29:03.811858+05:30",
-    "candidates": 5,
+    "ts": "2026-12-12T12:25:50.721045+05:30",
+    "candidates": 1,
     "published": 0,
     "escalated": 0,
     "errors": 0
