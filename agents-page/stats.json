@@ -1,17 +1,23 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-12T12:25:52.132755+05:30",
-  "candidates_surfaced": 187,
-  "auto_verified": 30,
-  "auto_verified_pct": 16,
+  "as_of": "2026-12-13T11:01:39.540163+05:30",
+  "candidates_surfaced": 181,
+  "auto_verified": 26,
+  "auto_verified_pct": 14,
   "escalated": 39,
-  "escalated_pct": 21,
-  "autonomous_commits": 30,
+  "escalated_pct": 22,
+  "autonomous_commits": 26,
   "operator_edited": 0,
-  "skipped": 115,
-  "cost_this_month_usd": 9.21,
-  "cost_per_published_entry_usd": 0.31,
+  "skipped": 113,
+  "cost_this_month_usd": 8.92,
+  "cost_per_published_entry_usd": 0.34,
   "autonomous_commits_list": [
+    {
+      "sha": "a46648f",
+      "prefix": "agent",
+      "title": "⚖️ Madras HC dismisses election petitions against TVK MLA in Tiruvallur, DMK MLA",
+      "timestamp": "2026-12-13T05:31:36Z"
+    },
     {
       "sha": "2f2401f",
       "prefix": "agent",
@@ -125,12 +131,6 @@
       "prefix": "agent",
       "title": "🟢 Government issues orders withdrawing 600 cases against farmers and teachers",
       "timestamp": "2026-11-16T23:15:39Z"
-    },
-    {
-      "sha": "ffc9ab7",
-      "prefix": "agent",
-      "title": "🟢 TNIPC holds first meeting — 112 MoUs, ₹1.14 lakh crore proposed, 74% implement",
-      "timestamp": "2026-11-15T19:36:49Z"
     }
   ],
   "escalated_list": [
@@ -331,31 +331,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-urges-tvk-mlas-to-stay-united-prioritise-public-grievances-avoid-controversies/article71690581.ece",
-      "skip_reason": "This article describes an internal TVK party meeting where CM Mr. Vijay verbally urged MLAs to maintain discipline and avoid controversies. While well-sourced and politically notable, it produces no c"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/when-jayalalithaa-sacked-ministers-even-before-they-moved-into-their-official-bungalows/article71686003.ece",
-      "skip_reason": "This article is a historical retrospective and political commentary piece comparing Jayalalithaa's ministerial management style with CM Mr. Vijay's, prompted by speculation about a cabinet reshuffle a"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/gang-robs-bank-agent-of-150-crore-collected-from-tasmac-outlets-in-kancheepuram/article71688496.ece",
-      "skip_reason": "This article reports a criminal robbery incident — a gang stealing ₹1.5 crore from a bank agent collecting TASMAC cash in Kancheepuram. While the facts are corroborated (The Hindu article, Facebook/In"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-leader-edappadi-palaniswami-takes-exception-to-karnataka-cm-shivakumars-remarks-on-mekedatu/article71687087.ece",
-      "skip_reason": "This article is squarely about opposition political rhetoric — AIADMK leader EPS criticising Karnataka CM Shivakumar and, in passing, criticising CM Mr. Vijay for 'maintaining silence.' There is no go"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-faces-criticism-from-its-allies/article71687050.ece",
-      "skip_reason": "This article is a report of intra-coalition political criticism — Congress MPs publicly criticising the TVK-led government over law and order and demanding a coordination committee. While the underlyi"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/videos/shows/watch-tamil-nadus-liquor-bottle-buyback-scheme-explained-focus-tamil-nadu/article71694394.ece",
@@ -905,9 +880,30 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/nagenthran-questions-presence-of-certain-individuals-in-vijays-norway-delegation/article71803663.ece",
       "skip_reason": "This article covers a BJP opposition leader (Nainar Nagenthran) raising political questions via a social media post about the composition of CM Mr. Vijay's Norway delegation. It is factional/political"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/are-former-aiadmk-members-feeling-alienated-in-the-ruling-tvk/article71807181.ece",
+      "skip_reason": "This article is about intra-party factional manoeuvring — specifically, whether former AIADMK members who joined TVK feel alienated and may return to their parent party. The sole concrete claim (M.C. "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/shivakumars-remarks-have-revealed-mekedatus-real-purpose-alleges-anbumani/article71807790.ece",
+      "skip_reason": "This article is a press statement by PMK president Anbumani Ramadoss demanding that CM Mr. Vijay convene an all-party meeting on the Mekedatu dam issue. No governance action has been taken by the TN g"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/chennai/councillors-urge-cm-vijay-to-scrap-proposed-kodungaiyur-waste-to-energy-plant/article71807586.ece",
+      "skip_reason": "This article reports a petition from 11 GCC councillors urging CM Mr. Vijay to scrap the Kodungaiyur WTE plant — but no governance action has been taken. The CM has not responded, no executive order h"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "a46648f",
+      "prefix": "agent",
+      "title": "⚖️ Madras HC dismisses election petitions against TVK MLA in Tiruvallur, DMK MLA",
+      "timestamp": "2026-12-13T05:31:36Z"
+    },
     {
       "sha": "2f2401f",
       "prefix": "agent",
@@ -961,18 +957,12 @@
       "prefix": "agent",
       "title": "⚖️ Supreme Court bars TN government from coercive action against SASTRA over 31.",
       "timestamp": "2026-11-24T01:35:43Z"
-    },
-    {
-      "sha": "a7d9d3a",
-      "prefix": "agent",
-      "title": "⚖️ Election petitions filed at Madras HC challenging two TVK bypoll wins",
-      "timestamp": "2026-11-24T01:35:43Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-12T12:25:50.721045+05:30",
-    "candidates": 1,
-    "published": 0,
+    "ts": "2026-12-13T11:01:36.700579+05:30",
+    "candidates": 4,
+    "published": 1,
     "escalated": 0,
     "errors": 0
   }

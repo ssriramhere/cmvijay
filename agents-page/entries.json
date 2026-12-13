@@ -1,5 +1,17 @@
 [
   {
+    "title": "⚖️ Madras HC dismisses election petitions against TVK MLA in Tiruvallur, DMK MLA in Villupuram",
+    "date": "December 12, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 858,
+        "output_tokens": 674,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
     "title": "✅ Pongal 2027 free dhotis and sarees: 50% of 1.77 crore units produced, Minister confirms",
     "date": "December 9, 2026",
     "reasoning": {
@@ -302,26 +314,12 @@
   {
     "title": "🟢 Korean auto firms Hwashin and Seoyon commit ₹1,370 cr to Tamil Nadu amid AP-shift reports",
     "date": "November 11, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 1034,
-        "output_tokens": 934,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM virtually inaugurates Raptee.HV experience centre; TIDCO commits ₹25 cr equity stake",
     "date": "November 11, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 843,
-        "output_tokens": 826,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 School Education Minister announces procurement committee, DVAC inquiry into library book scam",
@@ -341,26 +339,12 @@
   {
     "title": "🟢 Minister Rajmohan announces procurement committee after library book scam surfaces",
     "date": "November 10, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 879,
-        "output_tokens": 1181,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Justice M.V. Muralidharan appointed chairperson of TN SC/ST Commission",
     "date": "November 10, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 859,
-        "output_tokens": 780,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 G.O. issued — ₹1 crore compensation for families of police personnel killed on duty",
@@ -440,14 +424,7 @@
   {
     "title": "🟢 TASMAC mandates 3-year tenure cap for shop staff; A/B/C classification sets minimum headcounts",
     "date": "November 1, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 811,
-        "output_tokens": 647,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Tamil Nadu DA raised 60% to 63% — 16 lakh employees and pensioners benefit",
