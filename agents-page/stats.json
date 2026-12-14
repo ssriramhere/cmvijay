@@ -1,15 +1,15 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-13T11:01:39.540163+05:30",
-  "candidates_surfaced": 181,
-  "auto_verified": 26,
+  "as_of": "2026-12-14T10:19:54.985651+05:30",
+  "candidates_surfaced": 168,
+  "auto_verified": 24,
   "auto_verified_pct": 14,
-  "escalated": 39,
+  "escalated": 37,
   "escalated_pct": 22,
-  "autonomous_commits": 26,
+  "autonomous_commits": 24,
   "operator_edited": 0,
-  "skipped": 113,
-  "cost_this_month_usd": 8.92,
+  "skipped": 104,
+  "cost_this_month_usd": 8.27,
   "cost_per_published_entry_usd": 0.34,
   "autonomous_commits_list": [
     {
@@ -134,16 +134,6 @@
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/1401-crore-earmarked-for-6157-multi-storey-housing-flats-in-chennai-tamil-nadu-cm-vijay/article71693216.ece",
-      "reasoning": "Core facts are well-verified across two independent credible outlets (The Hindu and The Hans India): ₹1,401.75 crore earmarked for 6,157 EWS multi-storey flats across nine Chennai locations, executed by TNUHDB, with CM Mr. Vijay granting administrative sanction. No primacy claims are made. No site-s"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/over-61-84-lakh-tn-school-students-to-receive-cakes-on-childrens-day/3096676/",
-      "reasoning": "Core facts (₹9.27 crore, 61.84 lakh students, TNCSC procurement, 45g cake, 12-district two-packet plan) are corroborated by at least four independent outlets (ThePrint/PTI, Tribune India, Times of India, New Indian Express). No contradictions with existing site state. However, the article's 'first o"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-launches-distribution-of-cakes-greeting-cards-sweet-pongal-to-school-students-for-childrens-day/article71697560.ece",
@@ -331,61 +321,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/videos/shows/watch-tamil-nadus-liquor-bottle-buyback-scheme-explained-focus-tamil-nadu/article71694394.ece",
-      "skip_reason": "This candidate is a video explainer/feature piece published on 2026-11-12 summarising a scheme (TASMAC ₹10 bottle buyback) that launched on 2026-11-01 — approximately 11 days prior. The underlying gov"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/government-ready-to-face-no-confidence-motion-says-minister-sengottaiyan/article71693150.ece",
-      "skip_reason": "This article captures a ministerial press statement — Minister Sengottaiyan responding to reporters' questions about a possible no-confidence motion at a public event inauguration. There is no executi"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/minister-denies-allegations-against-tvk-mla/article71694332.ece",
-      "skip_reason": "This article is a political dispute — a minister (CTR Nirmal Kumar) denying factional allegations made by an opposition MP (Kanimozhi/DMK) about a TVK MLA's alleged misconduct. It contains no governan"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-urges-tamil-nadu-dgp-to-act-against-tvk-mla-for-sending-obscene-messages-to-kallakurichi-collector/article71693210.ece",
-      "skip_reason": "This article documents DMK (opposition) filing a complaint with the DGP against a TVK MLA and Stalin criticising CM Mr. Vijay for inaction — it is opposition political pressure without any governance "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-mla-arul-vignesh-denies-charges-of-sending-obscene-messages-to-kallakurichi-collector/article71686087.ece",
-      "skip_reason": "This article covers a TVK MLA denying personal misconduct allegations (sending obscene WhatsApp messages to a woman IAS Collector). While the story is politically significant and corroborated by multi"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-declines-to-spell-out-aiadmk-stand-on-possible-no-confidence-motion-against-tvk-govt/article71692922.ece",
-      "skip_reason": "This article covers AIADMK general secretary Edappadi K. Palaniswami deliberately declining to state his party's position on a hypothetical no-confidence motion — a non-committal political statement w"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-bjp-chief-nainar-nagenthran-alleges-keralam-medical-waste-dumped-in-tenkasi/article71692746.ece",
-      "skip_reason": "This article reports an opposition BJP leader's social media allegation against the TVK government — it is a political statement, not a governance action. No executive order, cabinet decision, scheme "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/entertainment/movies/mani-ratnam-inji-vellam-release-date-vijay-sethupathi-sai-pallavi-ar-rahman/article71692672.ece",
-      "skip_reason": "This article is pure entertainment news about a Tamil film 'Inji Vellam' directed by Mani Ratnam, starring Vijay Sethupathi and Sai Pallavi. It has no governance implications whatsoever. The 'Vijay' r"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/when-will-cm-vijay-wake-up-to-deteriorating-law-and-order-in-tamil-nadu-asks-dhinakaran/article71690057.ece",
-      "skip_reason": "The candidate article from The Hindu is purely an opposition political statement — AMMK general secretary T.T.V. Dhinakaran criticising CM Mr. Vijay on law and order via a social media post. It contai"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/pmk-demands-white-paper-on-alleged-fake-book-procurement-scam-in-tn-libraries/3096677/",
-      "skip_reason": "This article is an opposition party (PMK) press statement demanding a white paper — it is a political demand, not a governance action. The underlying library book procurement scam is a real and signif"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/aiadmk-seeks-legal-action-against-tvk-legislator-over-alleged-obscene-messages-to-collector/3096675/",
-      "skip_reason": "This article is fundamentally about an opposition party (AIADMK) filing a complaint against a ruling-party MLA over alleged personal misconduct — it is factional/political noise without a direct gover"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-continues-tirade-against-tvk-regime-on-investment-law-and-order-crime/article71697832.ece",
@@ -895,6 +830,16 @@
       "title": "",
       "url": "https://www.thehindu.com/news/cities/chennai/councillors-urge-cm-vijay-to-scrap-proposed-kodungaiyur-waste-to-energy-plant/article71807586.ece",
       "skip_reason": "This article reports a petition from 11 GCC councillors urging CM Mr. Vijay to scrap the Kodungaiyur WTE plant — but no governance action has been taken. The CM has not responded, no executive order h"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tasmac-outlets-continue-to-overcharge-customers/article71807741.ece",
+      "skip_reason": "This article is an investigative field report documenting ongoing malpractice at TASMAC outlets — staff refusing UPI payments and overcharging customers. While newsworthy journalism, it does not recor"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/udhayanidhi-stalin-questions-tvk-govt-over-cm-vijays-norway-visit/3125609/",
+      "skip_reason": "This article is a political opposition statement — DMK leader Udhayanidhi Stalin criticising the TVK government via a social media post about CM Mr. Vijay's Norway trip. It contains no governance acti"
     }
   ],
   "recent_commits": [
@@ -960,9 +905,9 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-13T11:01:36.700579+05:30",
-    "candidates": 4,
-    "published": 1,
+    "ts": "2026-12-14T10:19:53.570117+05:30",
+    "candidates": 2,
+    "published": 0,
     "escalated": 0,
     "errors": 0
   }
