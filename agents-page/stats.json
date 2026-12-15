@@ -1,17 +1,23 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-14T10:19:54.985651+05:30",
-  "candidates_surfaced": 168,
-  "auto_verified": 24,
-  "auto_verified_pct": 14,
-  "escalated": 37,
-  "escalated_pct": 22,
-  "autonomous_commits": 24,
+  "as_of": "2026-12-15T16:49:35.058048+05:30",
+  "candidates_surfaced": 167,
+  "auto_verified": 22,
+  "auto_verified_pct": 13,
+  "escalated": 40,
+  "escalated_pct": 24,
+  "autonomous_commits": 22,
   "operator_edited": 0,
-  "skipped": 104,
-  "cost_this_month_usd": 8.27,
-  "cost_per_published_entry_usd": 0.34,
+  "skipped": 102,
+  "cost_this_month_usd": 8.42,
+  "cost_per_published_entry_usd": 0.38,
   "autonomous_commits_list": [
+    {
+      "sha": "faad615",
+      "prefix": "agent",
+      "title": "✅ TVK govt's maiden Budget allocates ₹812 cr for brides' gold, ₹560 cr for newbo",
+      "timestamp": "2026-12-15T11:19:29Z"
+    },
     {
       "sha": "a46648f",
       "prefix": "agent",
@@ -125,25 +131,9 @@
       "prefix": "agent",
       "title": "🟢 CM Mr. Vijay inspects 108 emergency call centre; directs expedited ambulance p",
       "timestamp": "2026-11-17T22:05:18Z"
-    },
-    {
-      "sha": "b4ed75a",
-      "prefix": "agent",
-      "title": "🟢 Government issues orders withdrawing 600 cases against farmers and teachers",
-      "timestamp": "2026-11-16T23:15:39Z"
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-launches-distribution-of-cakes-greeting-cards-sweet-pongal-to-school-students-for-childrens-day/article71697560.ece",
-      "reasoning": "The article is a genuine, well-sourced governance action by CM Mr. Vijay on 2026-11-13 — a statewide Children's Day distribution of cakes (₹9.27 crore, 61.84 lakh beneficiaries), greeting cards, and sweet pongal to government school students and anganwadi children. The Hindu article is detailed and "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-collector-row-tamil-nadu-minister-vanni-arasu-says-vck-will-stand-by-victims/article71697242.ece",
-      "reasoning": "The article is factually well-corroborated across three whitelisted sources (The Hindu, New Indian Express, The News Minute) and involves a genuine governance-accountability story: a VCK coalition minister publicly defending a District Collector against alleged harassment by a TVK MLA, signalling in"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/former-civil-servants-urge-cm-vijay-to-restore-mandate-of-panel-on-union-state-relations/article71702201.ece",
@@ -318,49 +308,34 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-reaches-oslo-to-attend-nobel-peace-prize-ceremony/article71792172.ece",
       "reasoning": "The event is real, well-sourced across multiple outlets (The Hindu, Deccan Herald, Rediff), and the Nobel laureate (Navi Pillay) is confirmed by nobelpeaceprize.org. However, the candidate article contains a hard internal date contradiction: it states Mr. Vijay 'departed from Chennai airport late on"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-all-dmk-mlas-decline-govt-cars-announced-by-cm-vijay-august-21-2026/article71374071.ece",
+      "reasoning": "The article is a The Hindu newsletter (published Dec 15, 2026) that re-covers events from August 21, 2026 — a 4-month lag that requires human judgment on whether to surface a now-stale event. The lead story (all 59 DMK MLAs declining government cars) is well-corroborated by NDTV and vijay.com press "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-announces-car-facility-for-mlas-august-19-2026/article71365502.ece",
+      "reasoning": "The article is a newsletter digest published on December 15, 2026, covering events from August 19, 2026 — a ~4-month lag that a human editor should assess for timeliness. The core facts (MLA car facility, ₹75,000/month allowance, health insurance hike from ₹5L to ₹25L, milk procurement price rise ₹3"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-seeks-pm-modis-intervention-in-mekedatu-row-july-28-2026/article71277059.ece",
+      "reasoning": "The core governance facts are well-corroborated across multiple independent sources (CMO TN official posts, The Print, India Today, The Hindu's own separate CWRC article, Indian Kanoon SC document). However, escalation is warranted for two reasons: (1) There is a significant date discrepancy — the c"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-july-21-2026-tvk-government-maiden-budget-on-august-5/article71249899.ece",
+      "reasoning": "The core claim — TVK government's maiden Budget to be presented by Finance Minister N. Marie Wilson on August 5, 2026 — is well-corroborated by The Weekend Leader and The Hindu's own August 5 live-updates article confirming the budget was indeed presented. However, escalation is warranted for three "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/did-you-inquire-finance-minister-marie-wilson-in-connection-with-private-schools-fraud-case-madras-high-court-asks-ccb/article71814796.ece",
+      "reasoning": "The article is well-sourced (The Hindu + New Indian Express corroboration) and describes a genuine court ruling — a Madras High Court special Division Bench issuing formal notices to sitting TVK Finance Minister N. Marie Wilson in a ₹400-crore private schools fraud case. No primacy claims exist. How"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-continues-tirade-against-tvk-regime-on-investment-law-and-order-crime/article71697832.ece",
-      "skip_reason": "This article is entirely an opposition statement — AIADMK general secretary Edappadi K. Palaniswami issuing press releases criticising the TVK government on investment clearances, law and order, crime"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-karamadai-union-secretary-booked-on-sexual-harassment-charge/article71698486.ece",
-      "skip_reason": "This article covers the police booking of a TVK local-level party functionary (Karamadai union secretary Karupusamy) for sexual harassment and caste-based harassment of a woman party member. While fac"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/minister-nirmal-kumar-denies-allegations-against-tvks-kallakurichi-mla-arul-vignesh/article71694332.ece",
-      "skip_reason": "This article is squarely within the 'factional manoeuvring without policy effect' category defined in the scope filter. It covers Minister Nirmal Kumar defending a TVK MLA (Arul Vignesh) against alleg"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-must-be-wary-of-untrustworthy-ally-congress-bjp-leader-ram-madhav/article71697147.ece",
-      "skip_reason": "This article is a BJP leader (Ram Madhav) delivering political rhetoric at a press conference, warning CM Mr. Vijay about his Congress ally. There is no governance action, executive order, cabinet dec"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-faces-criticism-from-its-ally-over-law-and-order-in-tamil-nadu-allegations-against-kallakurichi-mla/article71687050.ece",
-      "skip_reason": "This article documents political criticism from Congress MPs (an ally party) directed at the TVK government over law and order and an MLA-Collector controversy. No governance action — executive order,"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/aiadmk-slipped-to-third-place-because-of-its-kumbhakarna-sleep-says-minister-sengottaiyan/article71697187.ece",
-      "skip_reason": "This article is a political exchange between a TVK minister (Sengottaiyan) and AIADMK opposition leader Palaniswami, consisting entirely of rhetorical point-scoring — a 'Kumbhakarna sleep' retort with"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/vijayan-visits-agitating-sanskrit-varsity-students-expresses-solidarity/3097716/",
-      "skip_reason": "This article is entirely about Pinarayi Vijayan — the CPI(M) veteran and former Chief Minister of Kerala — visiting protesting students at Sree Sankaracharya University of Sanskrit in Kalady, Kerala. "
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/palaniswami-slams-tn-cm-over-silence-on-mlas-conduct-rising-crimes/3097710/",
-      "skip_reason": "This article is an opposition political statement by AIADMK general secretary Edappadi K. Palaniswami criticising CM Mr. Vijay over law-and-order conditions and MLA conduct. It contains no governance "
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-to-protest-seeking-action-against-deputy-speaker-in-thuraiyur-assault-incident/article71702408.ece",
@@ -840,9 +815,45 @@
       "title": "",
       "url": "https://theprint.in/india/udhayanidhi-stalin-questions-tvk-govt-over-cm-vijays-norway-visit/3125609/",
       "skip_reason": "This article is a political opposition statement — DMK leader Udhayanidhi Stalin criticising the TVK government via a social media post about CM Mr. Vijay's Norway trip. It contains no governance acti"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-karnataka-cm-asks-vijay-to-defer-his-cauvery-talks-visit-july-31-2026/article71290556.ece",
+      "skip_reason": "This is a newsletter digest published on 2026-12-15 recapping an event from July 31, 2026 — a ~4.5-month-old story. The core event (Karnataka CM Shivakumar asking CM Mr. Vijay to defer his Bengaluru v"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-takes-a-ride-on-metro-train-july-29-2026/article71281567.ece",
+      "skip_reason": "The candidate article is a Tamil Nadu Today newsletter digest published on 2026-12-15 recapping events from 2026-07-29 — a ~4.5 month lag. The metro ride itself (item #4 in a multi-story roundup) is a"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijays-finale-movie-jana-nayagan-releases-july-23-2026/article71258425.ece",
+      "skip_reason": "This article is a Tamil Nadu Today newsletter whose lead story is the theatrical release of 'Jana Nayagan', CM Mr. Vijay's final film before his transition to full-time politics. This is explicitly ci"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-vilathikulam-dmk-mla-arrested-for-remarks-against-cm-vijay-july-20-2026/article71245335.ece",
+      "skip_reason": "This candidate is a newsletter digest re-surfacing a July 20, 2026 event in a December 15, 2026 wrapper — the underlying event is ~5 months old. More critically, the arrest of opposition DMK MLA G.V. "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/india-bloc-leaders-criticise-dmk-for-supporting-bjps-delimitation-formula/article71814553.ece",
+      "skip_reason": "This article reports on inter-party political friction within the INDIA bloc — specifically TVK's absence from a Congress-led delimitation seminar and criticism of the DMK's Lok Sabha vote. While well"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/nagenthran-criticises-congress-over-tvks-absence-from-conference-on-delimitation/article71813570.ece",
+      "skip_reason": "This article is squarely factional/political noise: it is a BJP opposition leader (Nainar Nagenthran) criticising the Congress party — not the TVK government — over TVK's absence from a Congress-organ"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "faad615",
+      "prefix": "agent",
+      "title": "✅ TVK govt's maiden Budget allocates ₹812 cr for brides' gold, ₹560 cr for newbo",
+      "timestamp": "2026-12-15T11:19:29Z"
+    },
     {
       "sha": "a46648f",
       "prefix": "agent",
@@ -896,19 +907,13 @@
       "prefix": "agent",
       "title": "🟢 Home Dept. G.O. withdraws 600 protest cases against farmers and teachers",
       "timestamp": "2026-11-25T23:05:36Z"
-    },
-    {
-      "sha": "5454b33",
-      "prefix": "agent",
-      "title": "⚖️ Supreme Court bars TN government from coercive action against SASTRA over 31.",
-      "timestamp": "2026-11-24T01:35:43Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-14T10:19:53.570117+05:30",
-    "candidates": 2,
-    "published": 0,
-    "escalated": 0,
+    "ts": "2026-12-15T16:49:32.124016+05:30",
+    "candidates": 12,
+    "published": 1,
+    "escalated": 5,
     "errors": 0
   }
 }

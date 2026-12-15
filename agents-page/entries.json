@@ -254,26 +254,12 @@
   {
     "title": "🟢 TN imposes stock limits on paddy, rice, and pulses; clearance deadline November 16",
     "date": "November 13, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 748,
-        "output_tokens": 709,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM chairs NE monsoon fishermen safety review; Coast Guard and Navy on standby",
     "date": "November 13, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 840,
-        "output_tokens": 896,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "⚖️ PMO sanctions prosecution of two IAS officers in ₹98.25-cr tender case",
@@ -288,14 +274,7 @@
   {
     "title": "🟢 G.O. raises guest lecturer honoraria by ₹5,000 across Tamil Nadu government colleges",
     "date": "November 12, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 1026,
-        "output_tokens": 687,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Korean auto firms Hwashin and Seoyon commit ₹1,370 cr to Tamil Nadu amid AP-shift reports",
@@ -831,6 +810,18 @@
     "title": "🟢 Maiden Budget tabled by FM Marie Wilson — Vetri Thamizhagam Vision Document, scheme-level allocations; ₹2,500 women's transfer NOT delivered",
     "date": "August 5, 2026",
     "reasoning": null
+  },
+  {
+    "title": "✅ TVK govt's maiden Budget allocates ₹812 cr for brides' gold, ₹560 cr for newborn ring scheme",
+    "date": "August 5, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 1070,
+        "output_tokens": 1000,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
   },
   {
     "title": "⚖️ TN government moves Supreme Court on Cauvery water release",
