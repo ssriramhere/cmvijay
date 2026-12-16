@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-15T16:49:35.058048+05:30",
-  "candidates_surfaced": 167,
+  "as_of": "2026-12-16T12:26:55.757633+05:30",
+  "candidates_surfaced": 171,
   "auto_verified": 22,
   "auto_verified_pct": 13,
-  "escalated": 40,
-  "escalated_pct": 24,
+  "escalated": 42,
+  "escalated_pct": 25,
   "autonomous_commits": 22,
   "operator_edited": 0,
-  "skipped": 102,
-  "cost_this_month_usd": 8.42,
-  "cost_per_published_entry_usd": 0.38,
+  "skipped": 104,
+  "cost_this_month_usd": 8.5,
+  "cost_per_published_entry_usd": 0.39,
   "autonomous_commits_list": [
     {
       "sha": "faad615",
@@ -333,24 +333,19 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/did-you-inquire-finance-minister-marie-wilson-in-connection-with-private-schools-fraud-case-madras-high-court-asks-ccb/article71814796.ece",
       "reasoning": "The article is well-sourced (The Hindu + New Indian Express corroboration) and describes a genuine court ruling — a Madras High Court special Division Bench issuing formal notices to sitting TVK Finance Minister N. Marie Wilson in a ₹400-crore private schools fraud case. No primacy claims exist. How"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/district-collector-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla/article71820990.ece",
+      "reasoning": "The bail ruling is a genuine court ruling (Madras High Court, Justice V. Lakshminarayanan, 2026-12-16) confirmed by two whitelisted sources — The Hindu and New Indian Express — with consistent facts. The MLA is identified as C. Arul Vignesh (Kallakurichi constituency, TVK), arrested on 2026-11-27 fo"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-drops-parandur-airport-project-august-24-2026/article71384510.ece",
+      "reasoning": "The core governance event (CM Mr. Vijay's Assembly statement dropping the Parandur airport project) is confirmed by multiple sources including The Hindu and Industrial Economist, and is substantively significant. However, three escalation triggers require human judgment: (1) the article is a newslet"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-to-protest-seeking-action-against-deputy-speaker-in-thuraiyur-assault-incident/article71702408.ece",
-      "skip_reason": "This article covers AIADMK's announcement of a protest and EPS's criticism of CM Mr. Vijay's silence — it is an opposition political reaction, not a governance action. The underlying Deputy Speaker as"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-writes-to-cm-vijay-seeking-all-party-meeting-on-cauvery-issue/article71702157.ece",
-      "skip_reason": "This article reports a letter from opposition leader M.K. Stalin (DMK) to CM Mr. Vijay requesting that the government convene an all-party meeting on the Cauvery/Mekedatu issue. The subject of the art"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/former-civil-servants-urge-cm-vijay-to-restore-mandate-of-panel-on-union-state-relations/article71702175.ece",
-      "skip_reason": "This article covers a civil society open letter from 72 former civil servants urging CM Mr. Vijay to reverse the government's November 6 disbanding of the High-Level Committee on Union-State Relations"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-urges-vijay-to-raise-mekedatu-issue-with-congress-leadership/article71704352.ece",
@@ -845,6 +840,31 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/nagenthran-criticises-congress-over-tvks-absence-from-conference-on-delimitation/article71813570.ece",
       "skip_reason": "This article is squarely factional/political noise: it is a BJP opposition leader (Nainar Nagenthran) criticising the Congress party — not the TVK government — over TVK's absence from a Congress-organ"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-slams-tvk-regime-over-lack-of-economic-growth-of-tn/article71819375.ece",
+      "skip_reason": "This article is a speech by AIADMK opposition leader Palaniswami at a Christmas celebration event, criticising the TVK government in broad, rhetorical terms ('rock bottom', 'mute spectator', 'publicit"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece",
+      "skip_reason": "This article covers CM Mr. Vijay's attendance at and inauguration of the Music Academy's 100th Annual Music Festival — a cultural/ceremonial event with no governance action, executive order, policy la"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/chennai/tvk-functionary-arrested-for-forcing-youth-to-lick-his-footwear-expelled-from-the-party/article71817485.ece",
+      "skip_reason": "This incident — a TVK district-level functionary assaulting an employee and being arrested and expelled — is a party discipline/criminal conduct story, not a governance action by the Tamil Nadu govern"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/nagenthran-condemns-alleged-humiliation-of-youth-by-tvk-functionaries/article71817680.ece",
+      "skip_reason": "This article covers BJP Tamil Nadu president Nainar Nagenthran condemning an alleged assault by TVK party functionaries via a social media post. It is squarely within the scope filter exclusions: fact"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/those-opposing-development-indulged-in-cowardly-act-chhattisgarh-dycm-on-assembly-violence/3127595/",
+      "skip_reason": "This article is entirely about Chhattisgarh state politics — specifically the Chhattisgarh Deputy Chief Minister Vijay Sharma reacting to tribal protesters storming the Chhattisgarh Legislative Assemb"
     }
   ],
   "recent_commits": [
@@ -910,10 +930,10 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-15T16:49:32.124016+05:30",
-    "candidates": 12,
-    "published": 1,
-    "escalated": 5,
+    "ts": "2026-12-16T12:26:54.130786+05:30",
+    "candidates": 7,
+    "published": 0,
+    "escalated": 2,
     "errors": 0
   }
 }
