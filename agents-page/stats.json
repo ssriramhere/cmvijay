@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-16T12:26:55.757633+05:30",
-  "candidates_surfaced": 171,
-  "auto_verified": 22,
-  "auto_verified_pct": 13,
-  "escalated": 42,
+  "as_of": "2026-12-17T03:35:25.311570+05:30",
+  "candidates_surfaced": 170,
+  "auto_verified": 21,
+  "auto_verified_pct": 12,
+  "escalated": 43,
   "escalated_pct": 25,
-  "autonomous_commits": 22,
+  "autonomous_commits": 21,
   "operator_edited": 0,
-  "skipped": 104,
-  "cost_this_month_usd": 8.5,
-  "cost_per_published_entry_usd": 0.39,
+  "skipped": 102,
+  "cost_this_month_usd": 8.39,
+  "cost_per_published_entry_usd": 0.4,
   "autonomous_commits_list": [
     {
       "sha": "faad615",
@@ -134,11 +134,6 @@
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/former-civil-servants-urge-cm-vijay-to-restore-mandate-of-panel-on-union-state-relations/article71702201.ece",
-      "reasoning": "The article is well-sourced and corroborated by at least two independent outlets (The Hindu and Economic Times Education), and the underlying facts — the November 6 dissolution of the Justice Kurian Joseph HLC, the removal of Part I of its report from tn.gov.in, and the CCG open letter signed by 72 "
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/ncw-calls-for-inquiry-seeks-report-from-dgp-over-kallakurichi-issue/article71705800.ece",
@@ -343,29 +338,19 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-today-newsletter-cm-vijay-drops-parandur-airport-project-august-24-2026/article71384510.ece",
       "reasoning": "The core governance event (CM Mr. Vijay's Assembly statement dropping the Parandur airport project) is confirmed by multiple sources including The Hindu and Industrial Economist, and is substantively significant. However, three escalation triggers require human judgment: (1) the article is a newslet"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-president-stalin-questions-noc-given-for-construction-on-tamil-nadu-cm-vijay-property/article71821798.ece",
+      "reasoning": "The article is well-corroborated by four independent outlets (The Hindu, The Print/PTI, Deccan Chronicle, DNA India) and involves a genuine governance-adjacent event: a Madras High Court observation that TNHB failed to explain why CM Mr. Vijay's NOC application was fast-tracked over ~34,000 pending "
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/dmk-alleges-abuse-of-office-in-grant-of-nod-to-cm-vijays-property/3128728/",
+      "reasoning": "This is a well-sourced story (PTI wire carried by ThePrint, Deccan Chronicle, Free Press Journal) about a Madras High Court order flagging procedural irregularities in the fast-tracking of a TNHB NOC for CM Mr. Vijay's Porur property, and a subsequent 18-page DVAC complaint by DMK seeking an FIR aga"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-urges-vijay-to-raise-mekedatu-issue-with-congress-leadership/article71704352.ece",
-      "skip_reason": "This article records an opposition statement by AIADMK's Palaniswami urging CM Mr. Vijay to raise the Mekedatu issue during a Delhi visit — it is not a governance action by the TVK government. No exec"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dhinakaran-vasan-urge-vijay-to-protect-interests-of-tn-farmers-in-mekedatu-issue/article71704365.ece",
-      "skip_reason": "This article is a political opposition statement — AMMK's T.T.V. Dhinakaran and TMC(M)'s G.K. Vasan criticising CM Mr. Vijay over the Mekedatu issue. There is no governance action, executive order, ca"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/police-intensify-investigation-in-sexual-harassment-case-against-tvk-functionary/article71702411.ece",
-      "skip_reason": "This article covers a sexual harassment case against a TVK party functionary (Karamadai union secretary Karupusamy) and a police investigation update. While factually corroborated by The News Minute a"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/bjp-to-stage-protest-over-allegations-of-tvk-mlas-inappropriate-messages-to-collector/article71701990.ece",
-      "skip_reason": "This article reports a BJP opposition party's announcement of a protest rally scheduled for November 18 — it is a political opposition action, not a governance action by the Tamil Nadu government. The"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-condemns-use-of-arohara-chant-to-praise-tamil-nadu-cm-vijay-minister/article71707097.ece",
@@ -865,6 +850,16 @@
       "title": "",
       "url": "https://theprint.in/india/those-opposing-development-indulged-in-cowardly-act-chhattisgarh-dycm-on-assembly-violence/3127595/",
       "skip_reason": "This article is entirely about Chhattisgarh state politics — specifically the Chhattisgarh Deputy Chief Minister Vijay Sharma reacting to tribal protesters storming the Chhattisgarh Legislative Assemb"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/nilgiri-documentation-centre-seeks-halt-of-eco-park-works-at-ooty-race-course/article71821666.ece",
+      "skip_reason": "This article reports a civil society group (Nilgiri Documentation Centre) sending an appeal to CM Mr. Vijay to halt eco park construction at the Ooty race course — ahead of his scheduled December 18 N"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/keralam-guv-chennithala-chandrasekhar-salute-heroes-of-1971-war-on-vijay-diwas/3128733/",
+      "skip_reason": "This article is entirely outside the scope of cmvijay.ai. It covers Vijay Diwas (the 55th anniversary of India's 1971 war victory), with tributes paid by Kerala's Governor Om Prakash Mathur, Ramesh Ch"
     }
   ],
   "recent_commits": [
@@ -930,10 +925,10 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-16T12:26:54.130786+05:30",
-    "candidates": 7,
+    "ts": "2026-12-17T03:35:23.253073+05:30",
+    "candidates": 5,
     "published": 0,
     "escalated": 2,
-    "errors": 0
+    "errors": 1
   }
 }
