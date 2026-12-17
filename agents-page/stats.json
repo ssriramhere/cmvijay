@@ -1,17 +1,23 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-17T03:35:25.311570+05:30",
-  "candidates_surfaced": 170,
+  "as_of": "2026-12-18T00:23:15.266272+05:30",
+  "candidates_surfaced": 169,
   "auto_verified": 21,
   "auto_verified_pct": 12,
-  "escalated": 43,
+  "escalated": 42,
   "escalated_pct": 25,
   "autonomous_commits": 21,
   "operator_edited": 0,
   "skipped": 102,
-  "cost_this_month_usd": 8.39,
+  "cost_this_month_usd": 8.33,
   "cost_per_published_entry_usd": 0.4,
   "autonomous_commits_list": [
+    {
+      "sha": "9ff364a",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay writes to Gadkari seeking permanent restoration of NH-181 ghat ro",
+      "timestamp": "2026-12-17T18:53:11Z"
+    },
     {
       "sha": "faad615",
       "prefix": "agent",
@@ -125,25 +131,9 @@
       "prefix": "agent",
       "title": "🟢 TN ministers submit ₹9,618 cr maritime memorandum to Centre; education dues ra",
       "timestamp": "2026-11-17T22:05:18Z"
-    },
-    {
-      "sha": "68625a2",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay inspects 108 emergency call centre; directs expedited ambulance p",
-      "timestamp": "2026-11-17T22:05:18Z"
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/ncw-calls-for-inquiry-seeks-report-from-dgp-over-kallakurichi-issue/article71705800.ece",
-      "reasoning": "The core facts are well-corroborated across four independent outlets (The Hindu, The Print, Hindustan Times, The News Minute) and the NCW's own official X/Twitter post. The NCW chairperson Vijaya Rahatkar's letter to the TN DGP is confirmed, as are the identities of MLA C. Arul Vignesh and IAS Colle"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-introduces-planning-permission-system-based-on-third-party-certification/article71705487.ece",
-      "reasoning": "The underlying governance action — a Government Order by the TN Housing and Urban Development Department introducing third-party certification for building plan approvals — is real, well-corroborated by two whitelisted sources (The Hindu and The New Indian Express), and has no contradictions with ex"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-issues-guidelines-for-annan-seer-marriage-assistance-scheme/article71711629.ece",
@@ -348,24 +338,14 @@
       "title": "",
       "url": "https://theprint.in/india/dmk-alleges-abuse-of-office-in-grant-of-nod-to-cm-vijays-property/3128728/",
       "reasoning": "This is a well-sourced story (PTI wire carried by ThePrint, Deccan Chronicle, Free Press Journal) about a Madras High Court order flagging procedural irregularities in the fast-tracking of a TNHB NOC for CM Mr. Vijay's Porur property, and a subsequent 18-page DVAC complaint by DMK seeking an FIR aga"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-hands-over-car-keys-to-75-tamil-nadu-mlas/article71826361.ece",
+      "reasoning": "The event is real and well-corroborated — CM Mr. Vijay did hand over government vehicles to MLAs on December 17, 2026, at the Secretariat in Chennai. However, the candidate article contains a significant internal factual inconsistency: the headline and summary state '75 MLAs' received cars, while th"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-condemns-use-of-arohara-chant-to-praise-tamil-nadu-cm-vijay-minister/article71707097.ece",
-      "skip_reason": "This article is entirely about BJP opposition politicians (K. Annamalai and Nainar Nagenthran) condemning a social media-reported incident at a religious festival — a committee member allegedly chanti"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/karthigai-deepam-lit-only-at-deepa-mandapam-for-over-150-years-tn-tells-sc/article71705025.ece",
-      "skip_reason": "This article reports a Supreme Court affidavit filed by the Tamil Nadu HR&CE Department defending the state's position in a long-running religious dispute over the Karthigai Deepam lighting at Thirupp"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Madurai/why-tamil-nadus-pastoralists-are-demanding-a-voice-in-wildlife-conservation/article71704546.ece",
-      "skip_reason": "This article is a community advocacy/opinion piece, not a report of a new governance action. The underlying governance event — the GO dated October 28, 2026 reconstituting the State Board for Wildlife"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/call-for-cancellation-of-tnmsc-tenders-for-repair-works-at-tasmac-warehouses-in-tamil-nadu/article71709061.ece",
@@ -860,9 +840,30 @@
       "title": "",
       "url": "https://theprint.in/india/keralam-guv-chennithala-chandrasekhar-salute-heroes-of-1971-war-on-vijay-diwas/3128733/",
       "skip_reason": "This article is entirely outside the scope of cmvijay.ai. It covers Vijay Diwas (the 55th anniversary of India's 1971 war victory), with tributes paid by Kerala's Governor Om Prakash Mathur, Ramesh Ch"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-mp-a-raja-alleges-noc-raised-tn-cm-vijays-porur-property-value-to-200-crore-demands-his-resignation/article71826372.ece",
+      "skip_reason": "This article covers an opposition political attack — DMK MP A. Raja demanding CM Mr. Vijay's resignation over the Porur NOC controversy. While the underlying NOC controversy may have governance implic"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-questions-clearance-for-cm-vijays-shopping-mall-project/article71827063.ece",
+      "skip_reason": "This article is a political reaction piece — AIADMK leader Palaniswami's social media post criticising the Housing Board clearance for CM Mr. Vijay's personal shopping mall. The substantive governance"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/arrangements-underway-for-tamil-nadu-cm-vijay-ooty-visit/article71826553.ece",
+      "skip_reason": "This article describes logistical and security preparations (police deployment, road clean-up, barricades) ahead of CM Mr. Vijay's visit to Ooty, which centres on a private hotel event and a road show"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "9ff364a",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay writes to Gadkari seeking permanent restoration of NH-181 ghat ro",
+      "timestamp": "2026-12-17T18:53:11Z"
+    },
     {
       "sha": "faad615",
       "prefix": "agent",
@@ -916,19 +917,13 @@
       "prefix": "agent",
       "title": "🟢 148 houses inaugurated at Krishnagiri Sri Lankan Tamil camp; cash assistance e",
       "timestamp": "2026-11-26T22:54:47Z"
-    },
-    {
-      "sha": "d7b6a69",
-      "prefix": "agent",
-      "title": "🟢 Home Dept. G.O. withdraws 600 protest cases against farmers and teachers",
-      "timestamp": "2026-11-25T23:05:36Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-17T03:35:23.253073+05:30",
+    "ts": "2026-12-18T00:23:11.700285+05:30",
     "candidates": 5,
-    "published": 0,
-    "escalated": 2,
-    "errors": 1
+    "published": 1,
+    "escalated": 1,
+    "errors": 0
   }
 }

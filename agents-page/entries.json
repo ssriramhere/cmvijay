@@ -1,5 +1,17 @@
 [
   {
+    "title": "🟢 CM Mr. Vijay writes to Gadkari seeking permanent restoration of NH-181 ghat road",
+    "date": "December 17, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 932,
+        "output_tokens": 866,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
     "title": "⚖️ Madras HC dismisses election petitions against TVK MLA in Tiruvallur, DMK MLA in Villupuram",
     "date": "December 12, 2026",
     "reasoning": {
@@ -218,14 +230,7 @@
   {
     "title": "🟢 Government issues orders withdrawing 600 cases against farmers and teachers",
     "date": "November 16, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 611,
-        "output_tokens": 612,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Home Dept. G.O. withdraws 600 protest cases against farmers and teachers",
