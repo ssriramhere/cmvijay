@@ -1,5 +1,17 @@
 [
   {
+    "title": "🟢 CM Mr. Vijay's maiden Nilgiris visit — ₹167 cr in projects, ₹55 cr welfare to 2,760 beneficiaries",
+    "date": "December 18, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 877,
+        "output_tokens": 683,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
     "title": "🟢 CM Mr. Vijay writes to Gadkari seeking permanent restoration of NH-181 ghat road",
     "date": "December 17, 2026",
     "reasoning": {
@@ -194,38 +206,17 @@
   {
     "title": "🟢 CM Mr. Vijay inspects 108 emergency call centre; directs expedited ambulance procurement",
     "date": "November 17, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 680,
-        "output_tokens": 696,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 TN ministers submit ₹9,618 cr maritime memorandum to Centre; education dues raised separately",
     "date": "November 17, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 1045,
-        "output_tokens": 847,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "⚖️ Madras HC strikes down TN's inter-state mineral transport ban as unconstitutional",
     "date": "November 17, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 943,
-        "output_tokens": 967,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 Government issues orders withdrawing 600 cases against farmers and teachers",

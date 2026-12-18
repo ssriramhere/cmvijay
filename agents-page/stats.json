@@ -1,17 +1,23 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-18T00:23:15.266272+05:30",
-  "candidates_surfaced": 169,
-  "auto_verified": 21,
-  "auto_verified_pct": 12,
-  "escalated": 42,
-  "escalated_pct": 25,
-  "autonomous_commits": 21,
+  "as_of": "2026-12-19T00:11:33.152691+05:30",
+  "candidates_surfaced": 170,
+  "auto_verified": 19,
+  "auto_verified_pct": 11,
+  "escalated": 40,
+  "escalated_pct": 24,
+  "autonomous_commits": 19,
   "operator_edited": 0,
-  "skipped": 102,
-  "cost_this_month_usd": 8.33,
-  "cost_per_published_entry_usd": 0.4,
+  "skipped": 107,
+  "cost_this_month_usd": 8.2,
+  "cost_per_published_entry_usd": 0.43,
   "autonomous_commits_list": [
+    {
+      "sha": "7e8128e",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay's maiden Nilgiris visit — ₹167 cr in projects, ₹55 cr welfare to",
+      "timestamp": "2026-12-18T18:41:30Z"
+    },
     {
       "sha": "9ff364a",
       "prefix": "agent",
@@ -125,25 +131,9 @@
       "prefix": "agent",
       "title": "⚖️ Madras HC strikes down TN's inter-state mineral transport ban as unconstituti",
       "timestamp": "2026-11-17T22:05:19Z"
-    },
-    {
-      "sha": "39f4174",
-      "prefix": "agent",
-      "title": "🟢 TN ministers submit ₹9,618 cr maritime memorandum to Centre; education dues ra",
-      "timestamp": "2026-11-17T22:05:18Z"
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-issues-guidelines-for-annan-seer-marriage-assistance-scheme/article71711629.ece",
-      "reasoning": "The Hindu article (Nov 17, 2026) reports a genuine governance action — a Government Order issuing detailed eligibility guidelines for the Annan Seer marriage assistance scheme. Two sources (The Hindu and New Indian Express) corroborate the scheme mechanics and the ₹812 crore allocation. However, a s"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-medical-services-corporation-floats-tenders-for-repair-works-at-tasmac-warehouses/article71702150.ece",
-      "reasoning": "The core facts are strongly verified: the Tamil Nadu government's own eProcurement portal (tntenders.gov.in) independently confirms all four TNMSC tenders for TASMAC warehouse repairs at Ambattur, Thirumazhisai, and Thanjavur, floated on November 12, 2026 with a closing date of November 20. The stor"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/cities/chennai/dri-seizes-over-70-kg-of-heroin-worth-700-crore-in-chennai/article71719314.ece",
@@ -346,11 +336,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/call-for-cancellation-of-tnmsc-tenders-for-repair-works-at-tasmac-warehouses-in-tamil-nadu/article71709061.ece",
-      "skip_reason": "The article reports a professional association (TNMOA) calling for cancellation of TNMSC tenders for TASMAC warehouse repairs — it is a civil society demand, not a government executive action, cabinet"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/reels-of-tvk-cadres-releasing-water-from-sothuparai-dam-embarrasses-government/article71715320.ece",
@@ -855,9 +840,45 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/arrangements-underway-for-tamil-nadu-cm-vijay-ooty-visit/article71826553.ece",
       "skip_reason": "This article describes logistical and security preparations (police deployment, road clean-up, barricades) ahead of CM Mr. Vijay's visit to Ooty, which centres on a private hotel event and a road show"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-does-not-care-about-rights-of-hindus-nagenthran/article71831849.ece",
+      "skip_reason": "This article is an opposition BJP press statement by Nainar Nagenthran criticising the TVK government over a Waqf property registration dispute in Kottur, Coimbatore. It contains no governance action "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-led-governments-termination-354-madurai-kamaraj-university-employees-is-social-injustice-says-anbumani/article71831837.ece",
+      "skip_reason": "This article is an opposition political statement by PMK president Anbumani Ramadoss criticising the TVK government — it is not a government executive order, cabinet decision, scheme launch, or court "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-has-shown-through-action-that-he-stands-by-secularism-thirumavalavan/article71827774.ece",
+      "skip_reason": "This article is a political speech by VCK leader Thol. Thirumavalavan praising CM Mr. Vijay's commitment to secularism at a commemorative event for IUML leader A.K.A. Abdul Samad's birth centenary. Wh"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-congress-mla-new-official-car-meets-with-accident-a-day-after-being-handed-over-by-cm-vijay/article71829990.ece",
+      "skip_reason": "The article's subject is a road accident involving an MLA's new official car — an incidental event with no governance implication. The underlying governance action (CM Mr. Vijay distributing official "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/chennai/man-from-gingee-who-was-assaulted-by-tvk-functionary-found-in-kancheepuram-government-hospital-after-being-reported-missing/article71826875.ece",
+      "skip_reason": "This article covers a criminal assault incident involving a TVK party functionary (Purushothaman) and his son — not a governance action by CM Mr. Vijay or the Tamil Nadu government. The arrest was rou"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/vijayvargiya-tells-public-representatives-to-win-peoples-hearts-shun-image-building-exercises/3130609/",
+      "skip_reason": "This article is entirely unrelated to Tamil Nadu CM Mr. Joseph Vijay (TVK) or the Tamil Nadu government. It covers Kailash Vijayvargiya — a Madhya Pradesh Urban Development and Housing Minister — spea"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "7e8128e",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay's maiden Nilgiris visit — ₹167 cr in projects, ₹55 cr welfare to",
+      "timestamp": "2026-12-18T18:41:30Z"
+    },
     {
       "sha": "9ff364a",
       "prefix": "agent",
@@ -911,19 +932,13 @@
       "prefix": "agent",
       "title": "🟢 CM reviews rainfall deficit; issues six-point directive, allocates ₹13.26 cr f",
       "timestamp": "2026-11-27T22:36:13Z"
-    },
-    {
-      "sha": "75ce3dc",
-      "prefix": "agent",
-      "title": "🟢 148 houses inaugurated at Krishnagiri Sri Lankan Tamil camp; cash assistance e",
-      "timestamp": "2026-11-26T22:54:47Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-18T00:23:11.700285+05:30",
-    "candidates": 5,
+    "ts": "2026-12-19T00:11:30.262454+05:30",
+    "candidates": 7,
     "published": 1,
-    "escalated": 1,
+    "escalated": 0,
     "errors": 0
   }
 }
