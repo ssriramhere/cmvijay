@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-19T00:11:33.152691+05:30",
-  "candidates_surfaced": 170,
+  "as_of": "2026-12-19T23:38:18.733914+05:30",
+  "candidates_surfaced": 176,
   "auto_verified": 19,
   "auto_verified_pct": 11,
   "escalated": 40,
-  "escalated_pct": 24,
+  "escalated_pct": 23,
   "autonomous_commits": 19,
   "operator_edited": 0,
-  "skipped": 107,
-  "cost_this_month_usd": 8.2,
-  "cost_per_published_entry_usd": 0.43,
+  "skipped": 113,
+  "cost_this_month_usd": 8.42,
+  "cost_per_published_entry_usd": 0.44,
   "autonomous_commits_list": [
     {
       "sha": "7e8128e",
@@ -870,6 +870,36 @@
       "title": "",
       "url": "https://theprint.in/india/vijayvargiya-tells-public-representatives-to-win-peoples-hearts-shun-image-building-exercises/3130609/",
       "skip_reason": "This article is entirely unrelated to Tamil Nadu CM Mr. Joseph Vijay (TVK) or the Tamil Nadu government. It covers Kailash Vijayvargiya — a Madhya Pradesh Urban Development and Housing Minister — spea"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-announces-plans-to-launch-political-party-after-pongal/article71835619.ece",
+      "skip_reason": "This article is primarily about K. Annamalai's announcement of plans to launch a new political party — an opposition political development with no direct governance action, executive order, cabinet de"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/address-public-issues-instead-of-conducting-roadshows-on-district-visits-palaniswami-tells-vijay/article71834960.ece",
+      "skip_reason": "This article is an opposition press statement by AIADMK general secretary Edappadi K. Palaniswami criticising CM Mr. Vijay's district visit style and the Water Resources Minister's absence from a pane"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/chennai/on-vijay-diwas-avadi-names-park-after-martyr/article71834825.ece",
+      "skip_reason": "This article covers a local Avadi Corporation decision to name a park after martyred soldier Major Mukund Varadarajan on Vijay Diwas (December 16, 2026). While factually accurate — the date, the Ashok"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-will-rely-on-its-traditional-strength-in-perundurai-ambasamudram-to-meet-adversaries-challenge/article71831307.ece",
+      "skip_reason": "This article is entirely about AIADMK's internal electoral strategy and campaign preparations for the Perundurai and Ambasamudram by-elections. While the underlying defection of Jayakumar and Esakki S"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/pinarayi-vijayan-seeks-withdrawal-of-restrictions-on-cargo-movement-by-lakshadweep-admn/3131431/",
+      "skip_reason": "This article is entirely out of scope for cmvijay.ai. It concerns Pinarayi Vijayan — Leader of Opposition in the Kerala Assembly — making demands about Lakshadweep administration cargo policies. It ha"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/two-yerawada-jail-inmates-booked-for-submitting-fake-medical-certificates-to-get-parole/3131373/",
+      "skip_reason": "This article is entirely outside the scope of cmvijay.ai. It concerns two inmates at Yerawada Central Jail in Pune, Maharashtra, booked for submitting fake medical certificates to obtain parole. It ha"
     }
   ],
   "recent_commits": [
@@ -935,9 +965,9 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-19T00:11:30.262454+05:30",
-    "candidates": 7,
-    "published": 1,
+    "ts": "2026-12-19T23:38:17.126495+05:30",
+    "candidates": 6,
+    "published": 0,
     "escalated": 0,
     "errors": 0
   }
