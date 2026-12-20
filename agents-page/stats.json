@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-19T23:38:18.733914+05:30",
-  "candidates_surfaced": 176,
-  "auto_verified": 19,
-  "auto_verified_pct": 11,
+  "as_of": "2026-12-20T23:39:59.365985+05:30",
+  "candidates_surfaced": 169,
+  "auto_verified": 17,
+  "auto_verified_pct": 10,
   "escalated": 40,
-  "escalated_pct": 23,
-  "autonomous_commits": 19,
+  "escalated_pct": 24,
+  "autonomous_commits": 17,
   "operator_edited": 0,
-  "skipped": 113,
-  "cost_this_month_usd": 8.42,
-  "cost_per_published_entry_usd": 0.44,
+  "skipped": 109,
+  "cost_this_month_usd": 8.11,
+  "cost_per_published_entry_usd": 0.48,
   "autonomous_commits_list": [
     {
       "sha": "7e8128e",
@@ -336,46 +336,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/reels-of-tvk-cadres-releasing-water-from-sothuparai-dam-embarrasses-government/article71715320.ece",
-      "skip_reason": "This article covers TVK party cadres opening a downstream irrigation sluice without permission and posting misleading social media reels — a factional indiscipline/embarrassment story with no substant"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tangedco-foreman-held-in-ranipet-for-bribery/article71715938.ece",
-      "skip_reason": "This is a routine DVAC trap-and-arrest of a low-level Tangedco foreman for a ₹3,000 bribe — a standard operational law enforcement action by a pre-existing institution. It does not represent a new exe"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/eps-condemns-opening-of-sothuparai-dam-by-tvk-functionaries/article71715916.ece",
-      "skip_reason": "This article covers TVK party cadres unauthorisedly opening a dam sluice gate for social media reels, followed by opposition condemnation from EPS. While the WRD filing a police complaint is a real pr"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/disgruntled-tvk-mlas-may-topple-the-government-says-regupathy/article71716338.ece",
-      "skip_reason": "This article reports opposition rhetoric from former DMK minister S. Regupathy, who himself qualifies his claim as 'unconfirmed information.' There is no governance action — no floor test called, no f"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/bjp-seeks-action-against-kallakurichi-tvk-mla/article71715957.ece",
-      "skip_reason": "This article reports a BJP opposition demonstration demanding CM Mr. Vijay take action against a TVK MLA — it is a political pressure event, not a governance action. No executive order, cabinet decisi"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-versus-dmk-social-media-war-should-remain-constructive-not-turn-ugly-madras-high-court-judge/article71715987.ece",
-      "skip_reason": "This article reports oral observations by a Madras High Court judge during a hearing — no binding order, injunction, or judgment was issued. The substantive content is inter-party factional friction b"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/vice-president-tn-governor-cm-vijay-pay-tribute-to-freedom-fighter-vo-chidambaranar-on-death-anniversary/article71715386.ece",
-      "skip_reason": "This article covers a purely ceremonial tribute event — CM Mr. Vijay, the Vice-President, and the TN Governor each posted on X and a minister laid floral tributes at a portrait on V.O. Chidambaranar's"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-flays-tvk-led-govt-over-delay-in-appointing-cauvery-technical-cell-vice-chairman/article71715094.ece",
-      "skip_reason": "This article reports K. Annamalai's social media criticism of the TVK government over an administrative vacancy — it is opposition political commentary, not a governance action. No executive order, ca"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-bjp-chief-nainar-nagenthran-slams-tvk-govt-over-alleged-halting-of-1000-assistance-to-women/article71719838.ece",
@@ -900,6 +860,26 @@
       "title": "",
       "url": "https://theprint.in/india/two-yerawada-jail-inmates-booked-for-submitting-fake-medical-certificates-to-get-parole/3131373/",
       "skip_reason": "This article is entirely outside the scope of cmvijay.ai. It concerns two inmates at Yerawada Central Jail in Pune, Maharashtra, booked for submitting fake medical certificates to obtain parole. It ha"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece",
+      "skip_reason": "This article is a speech by DMK opposition leader M.K. Stalin at a Christmas celebration in Kolathur constituency. It contains no governance action — no executive order, cabinet decision, scheme launc"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-faces-an-uphill-battle-in-tamil-nadus-changing-political-landscape/article71838133.ece",
+      "skip_reason": "This article is a political analysis piece about former BJP Tamil Nadu president K. Annamalai's plans to convert his 'We The Leaders' organisation into a political party after Pongal 2027. It contains"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-slammed-for-indifference-to-cauvery-farmers-misery/article71837844.ece",
+      "skip_reason": "This article is an opposition political statement by AMMK's T.T.V. Dhinakaran criticising the TVK government's handling of the Cauvery delta drought — it contains no governance action (no executive or"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/hc-order-paves-way-for-khairatabad-assembly-bypoll/3131519/",
+      "skip_reason": "This article is entirely about Telangana state politics — specifically a Telangana High Court order concerning a bypoll in the Khairatabad Assembly constituency (Hyderabad). It has zero connection to "
     }
   ],
   "recent_commits": [
@@ -965,8 +945,8 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-19T23:38:17.126495+05:30",
-    "candidates": 6,
+    "ts": "2026-12-20T23:39:57.429494+05:30",
+    "candidates": 4,
     "published": 0,
     "escalated": 0,
     "errors": 0
