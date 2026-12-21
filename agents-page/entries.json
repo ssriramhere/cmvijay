@@ -1,5 +1,29 @@
 [
   {
+    "title": "🟨 CM Mr. Vijay writes to PM Modi demanding withdrawal of NBWL Mekedatu survey clearance",
+    "date": "December 21, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 919,
+        "output_tokens": 1070,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
+    "title": "✅ CM Mr. Vijay distributes ₹12.34 cr to 64 startups under TANSEED and Space Tech Fund",
+    "date": "December 21, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 1083,
+        "output_tokens": 1062,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
     "title": "🟢 CM Mr. Vijay's maiden Nilgiris visit — ₹167 cr in projects, ₹55 cr welfare to 2,760 beneficiaries",
     "date": "December 18, 2026",
     "reasoning": {
@@ -158,14 +182,7 @@
   {
     "title": "🟢 CM Mr. Vijay meets Renault Group CEO, urges expanded Tamil Nadu investment",
     "date": "November 19, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 962,
-        "output_tokens": 860,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay virtually inaugurates hospital and college infrastructure worth ₹262.15 crore",

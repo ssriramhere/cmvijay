@@ -1,17 +1,29 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-20T23:39:59.365985+05:30",
-  "candidates_surfaced": 169,
-  "auto_verified": 17,
-  "auto_verified_pct": 10,
-  "escalated": 40,
-  "escalated_pct": 24,
-  "autonomous_commits": 17,
+  "as_of": "2026-12-22T03:31:46.168278+05:30",
+  "candidates_surfaced": 170,
+  "auto_verified": 18,
+  "auto_verified_pct": 11,
+  "escalated": 39,
+  "escalated_pct": 23,
+  "autonomous_commits": 18,
   "operator_edited": 0,
-  "skipped": 109,
-  "cost_this_month_usd": 8.11,
-  "cost_per_published_entry_usd": 0.48,
+  "skipped": 110,
+  "cost_this_month_usd": 8.08,
+  "cost_per_published_entry_usd": 0.45,
   "autonomous_commits_list": [
+    {
+      "sha": "e96b6a8",
+      "prefix": "agent",
+      "title": "✅ CM Mr. Vijay distributes ₹12.34 cr to 64 startups under TANSEED and Space Tech",
+      "timestamp": "2026-12-21T22:01:42Z"
+    },
+    {
+      "sha": "064d27c",
+      "prefix": "agent",
+      "title": "🟨 CM Mr. Vijay writes to PM Modi demanding withdrawal of NBWL Mekedatu survey cl",
+      "timestamp": "2026-12-21T22:01:41Z"
+    },
     {
       "sha": "7e8128e",
       "prefix": "agent",
@@ -119,31 +131,9 @@
       "prefix": "agent",
       "title": "🟢 CM inaugurates ₹174.97 cr Chennai civic projects; Amazon-funded modular STP at",
       "timestamp": "2026-11-18T21:49:20Z"
-    },
-    {
-      "sha": "130017c",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay virtually inaugurates hospital and college infrastructure worth ₹",
-      "timestamp": "2026-11-18T21:49:20Z"
-    },
-    {
-      "sha": "d692168",
-      "prefix": "agent",
-      "title": "⚖️ Madras HC strikes down TN's inter-state mineral transport ban as unconstituti",
-      "timestamp": "2026-11-17T22:05:19Z"
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/chennai/dri-seizes-over-70-kg-of-heroin-worth-700-crore-in-chennai/article71719314.ece",
-      "reasoning": "The DRI heroin seizure is factually confirmed by multiple credible sources (TOI, PTI/Rediff, NDTV, Deccan Herald) and is a significant law-enforcement event. However, three issues require human judgment: (1) The article summary contains a factual inaccuracy — DRI intercepted a vehicle *near* an ice "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/chennai/ministers-remarks-hint-at-further-delays-in-ecr-4-lane-corridor-project/article71713084.ece",
-      "reasoning": "The Hindu (two bylined journalists) reports that State Highways Minister Aadhav Arjuna stated on November 13, 2026 that the ₹2,100 crore ECR elevated corridor (Thiruvanmiyur–Uthandi, 13.4 km) has been referred to a high-level committee and may be cancelled, citing tender irregularities (contract awa"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/collector-files-complaint-against-kallakurichi-tvk-mla/article71736185.ece",
@@ -333,34 +323,14 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-hands-over-car-keys-to-75-tamil-nadu-mlas/article71826361.ece",
       "reasoning": "The event is real and well-corroborated — CM Mr. Vijay did hand over government vehicles to MLAs on December 17, 2026, at the Secretariat in Chennai. However, the candidate article contains a significant internal factual inconsistency: the headline and summary state '75 MLAs' received cars, while th"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-announces-all-party-meeting-on-mekedatu-on-december-28/article71841354.ece",
+      "reasoning": "The core facts are robustly verified across four independent outlets (The Hindu, The News Minute, Udayavani, Hindu BusinessLine) and an official state government press release: CM Mr. Vijay has called an all-party meeting on December 28 at Kalaivanar Arangam to discuss the NBWL's recommendation perm"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-bjp-chief-nainar-nagenthran-slams-tvk-govt-over-alleged-halting-of-1000-assistance-to-women/article71719838.ece",
-      "skip_reason": "This article reports an opposition BJP leader's political accusation that the ₹1,000 Kalaignar Magalir Urimai Thogai scheme has been halted — a claim the TVK government explicitly denied within the sa"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-mla-vs-babu-who-defeated-mk-stalin-in-kolathur-passes-away/article71719587.ece",
-      "skip_reason": "V.S. Babu's death is confirmed by multiple credible sources (The Hindu, TNIE, Times of India, Tribune India, Wikipedia) and the facts are internally consistent — age 75, cardiac arrest on November 19,"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/tn-tvk-functionaries-obsession-with-reels-lands-them-in-trouble-over-unauthorised-dam-opening-row/3103061/",
-      "skip_reason": "This article covers a political embarrassment involving TVK party functionaries who unauthorisedly opened a canal sluice gate and posted misleading reels — it is factional/party misconduct noise, not "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-turns-pallbearer-at-kolathur-mla-vs-babus-funeral/article71724434.ece",
-      "skip_reason": "This article documents CM Mr. Vijay acting as a pallbearer at the funeral of Kolathur MLA V.S. Babu — a personal and ceremonial act of mourning, not a governance action, executive order, cabinet decis"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-dismisses-as-withdrawn-former-minister-c-vijayabaskars-plea-in-gutkha-case/article71723413.ece",
-      "skip_reason": "This article covers a procedural court development — a withdrawal of a defective petition — in a legacy 2016 CBI gutkha scam case against C. Vijayabaskar, a former AIADMK minister now affiliated with "
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/political-rivals-cinema-veterans-share-spotlight-at-anirudh-kavya-wedding-reception/article71729098.ece",
@@ -880,9 +850,51 @@
       "title": "",
       "url": "https://theprint.in/india/hc-order-paves-way-for-khairatabad-assembly-bypoll/3131519/",
       "skip_reason": "This article is entirely about Telangana state politics — specifically a Telangana High Court order concerning a bypoll in the Khairatabad Assembly constituency (Hyderabad). It has zero connection to "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-slams-tvk-led-government-for-hiking-mla-salaries-and-allowances/article71841762.ece",
+      "skip_reason": "This article is an opposition political reaction piece — K. Annamalai criticising the MLA salary hike — not a governance action article. The underlying G.O. (Dec 4, 2026) is a real executive order con"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-welcomes-governments-all-party-meeting-cancels-dmk-meeting/article71842476.ece",
+      "skip_reason": "This article is primarily about opposition party dynamics — DMK president M.K. Stalin welcoming the government's all-party meeting and cancelling his own rival meeting, while alleging political motiva"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/entertainment/ttf-vasan-bigg-boss-tamil-season-10-vijay-sethupathi-jason-kaushi/article71840856.ece",
+      "skip_reason": "This article is pure entertainment/reality television news — a YouTuber winning Bigg Boss Tamil Season 10, hosted by actor Vijay Sethupathi. It has zero governance implications: no executive order, no"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-hails-discovery-of-3000-year-old-human-skeletons-in-tenkasi-as-milestone-in-tamil-history/article71840703.ece",
+      "skip_reason": "Mr. Vijay's action here is limited to a congratulatory post on X praising an archaeological discovery made by the Tamil Nadu Department of Archaeology. There is no executive order, cabinet decision, s"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/2026-witnessed-a-seismic-change-in-tamil-nadu-politics/article71840068.ece",
+      "skip_reason": "This article is a year-end political retrospective/analysis piece by The Hindu's T. Ramakrishnan. It recaps the 2026 Tamil Nadu Assembly election outcome (TVK winning 108 seats as the single largest p"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/vijayendra-accuses-cong-of-double-standards-on-womens-quota/3132422/",
+      "skip_reason": "This article is entirely about Karnataka state politics — specifically Karnataka BJP president B Y Vijayendra criticising the Karnataka Congress government over women's reservation in the state Cabine"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "e96b6a8",
+      "prefix": "agent",
+      "title": "✅ CM Mr. Vijay distributes ₹12.34 cr to 64 startups under TANSEED and Space Tech",
+      "timestamp": "2026-12-21T22:01:42Z"
+    },
+    {
+      "sha": "064d27c",
+      "prefix": "agent",
+      "title": "🟨 CM Mr. Vijay writes to PM Modi demanding withdrawal of NBWL Mekedatu survey cl",
+      "timestamp": "2026-12-21T22:01:41Z"
+    },
     {
       "sha": "7e8128e",
       "prefix": "agent",
@@ -930,25 +942,13 @@
       "prefix": "agent",
       "title": "🟢 CM Mr. Vijay departs for Norway to attend Nobel Peace Prize ceremony for Ms. P",
       "timestamp": "2026-12-03T16:23:53Z"
-    },
-    {
-      "sha": "c85a8e3",
-      "prefix": "agent",
-      "title": "⚖️ Madras HC refuses to dismiss election petition against CM Mr. Vijay's Perambu",
-      "timestamp": "2026-11-27T22:36:15Z"
-    },
-    {
-      "sha": "612cfc9",
-      "prefix": "agent",
-      "title": "🟢 CM reviews rainfall deficit; issues six-point directive, allocates ₹13.26 cr f",
-      "timestamp": "2026-11-27T22:36:13Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-20T23:39:57.429494+05:30",
-    "candidates": 4,
-    "published": 0,
-    "escalated": 0,
+    "ts": "2026-12-22T03:31:42.436926+05:30",
+    "candidates": 9,
+    "published": 2,
+    "escalated": 1,
     "errors": 0
   }
 }
