@@ -197,14 +197,7 @@
   {
     "title": "🟢 State sanctions ₹386.91 cr for 1,604 urban infrastructure projects under CMIUDM",
     "date": "November 18, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 920,
-        "output_tokens": 926,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay inspects 108 emergency call centre; directs expedited ambulance procurement",

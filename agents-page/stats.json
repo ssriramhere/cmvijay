@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-22T03:31:46.168278+05:30",
-  "candidates_surfaced": 170,
-  "auto_verified": 18,
-  "auto_verified_pct": 11,
-  "escalated": 39,
+  "as_of": "2026-12-23T01:45:08.169584+05:30",
+  "candidates_surfaced": 172,
+  "auto_verified": 17,
+  "auto_verified_pct": 10,
+  "escalated": 40,
   "escalated_pct": 23,
-  "autonomous_commits": 18,
+  "autonomous_commits": 17,
   "operator_edited": 0,
-  "skipped": 110,
-  "cost_this_month_usd": 8.08,
-  "cost_per_published_entry_usd": 0.45,
+  "skipped": 112,
+  "cost_this_month_usd": 8.2,
+  "cost_per_published_entry_usd": 0.48,
   "autonomous_commits_list": [
     {
       "sha": "e96b6a8",
@@ -328,19 +328,14 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-announces-all-party-meeting-on-mekedatu-on-december-28/article71841354.ece",
       "reasoning": "The core facts are robustly verified across four independent outlets (The Hindu, The News Minute, Udayavani, Hindu BusinessLine) and an official state government press release: CM Mr. Vijay has called an all-party meeting on December 28 at Kalaivanar Arangam to discuss the NBWL's recommendation perm"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-has-succumbed-to-pressure-from-governor-says-anbumani/article71845502.ece",
+      "reasoning": "The article is an opposition political statement (PMK's Anbumani criticising the TVK government), but the underlying governance event it references — the TVK government's Madras High Court submission agreeing to include a UGC nominee in VC search committees, reversing a long-standing policy position"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/political-rivals-cinema-veterans-share-spotlight-at-anirudh-kavya-wedding-reception/article71729098.ece",
-      "skip_reason": "This article covers a private celebrity wedding reception (composer Anirudh's wedding) where CM Mr. Vijay happened to be present alongside political rivals and film industry figures. It contains zero "
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/thirupparankundram-lamp-row-aiadmk-bjp-hail-sc-order-vck-opposes-move/3104937/",
-      "skip_reason": "This article covers political party reactions (AIADMK, BJP, VCK, DMK) to a Supreme Court order on the Thirupparankundram lamp dispute. The SC order itself is real and well-sourced (Bar & Bench, Nov 20"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-to-hold-meeting-with-mlas-of-allies-supporting-parties/article71731205.ece",
@@ -880,6 +875,26 @@
       "title": "",
       "url": "https://theprint.in/india/vijayendra-accuses-cong-of-double-standards-on-womens-quota/3132422/",
       "skip_reason": "This article is entirely about Karnataka state politics — specifically Karnataka BJP president B Y Vijayendra criticising the Karnataka Congress government over women's reservation in the state Cabine"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/pil-in-madras-hc-accuses-ex-minister-c-vijayabaskar-of-illegal-quarrying-across-pudukottai-district/article71844841.ece",
+      "skip_reason": "This PIL is at the notice-issuance stage only — the Madras HC has merely ordered notices returnable by January 28, 2027, with no substantive ruling or government action. The accused, C. Vijayabaskar, "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijays-shopping-mall-case-madras-high-court-refuses-to-stay-single-judges-order/article71844063.ece",
+      "skip_reason": "This article concerns a Madras High Court procedural development — a Division Bench declining to stay a single judge's adverse remarks and issuing notices returnable in four weeks — in a case about CM"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-says-his-govt-committed-to-welfare-of-all-guided-by-love-inclusiveness-equality/article71844286.ece",
+      "skip_reason": "This article covers Mr. Vijay's speech at a TVK party Christmas celebration at Neelankarai, Chennai on December 22, 2026. The content is entirely rhetorical — a parable about responding to criticism w"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/farmer-dies-by-suicide-over-crop-failure-in-tn-oppn-leaders-slam-tvk-govt/3133293/",
+      "skip_reason": "This article reports a tragic individual farmer suicide and opposition political condemnation, but contains no governance action by the TVK government — no executive order, scheme launch, cabinet deci"
     }
   ],
   "recent_commits": [
@@ -945,9 +960,9 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-22T03:31:42.436926+05:30",
-    "candidates": 9,
-    "published": 2,
+    "ts": "2026-12-23T01:45:06.509984+05:30",
+    "candidates": 5,
+    "published": 0,
     "escalated": 1,
     "errors": 0
   }
