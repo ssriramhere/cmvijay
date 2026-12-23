@@ -1,17 +1,23 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-23T01:45:08.169584+05:30",
-  "candidates_surfaced": 172,
+  "as_of": "2026-12-24T01:18:43.229283+05:30",
+  "candidates_surfaced": 171,
   "auto_verified": 17,
   "auto_verified_pct": 10,
   "escalated": 40,
   "escalated_pct": 23,
   "autonomous_commits": 17,
   "operator_edited": 0,
-  "skipped": 112,
-  "cost_this_month_usd": 8.2,
+  "skipped": 111,
+  "cost_this_month_usd": 8.15,
   "cost_per_published_entry_usd": 0.48,
   "autonomous_commits_list": [
+    {
+      "sha": "5d208f3",
+      "prefix": "agent",
+      "title": "🟢 24 districts declared drought-affected; ₹1,000 crore first-phase relief ordere",
+      "timestamp": "2026-12-23T19:48:40Z"
+    },
     {
       "sha": "e96b6a8",
       "prefix": "agent",
@@ -125,12 +131,6 @@
       "prefix": "agent",
       "title": "🟢 CM Mr. Vijay meets Renault Group CEO, urges expanded Tamil Nadu investment",
       "timestamp": "2026-11-19T22:02:42Z"
-    },
-    {
-      "sha": "7fd07a5",
-      "prefix": "agent",
-      "title": "🟢 CM inaugurates ₹174.97 cr Chennai civic projects; Amazon-funded modular STP at",
-      "timestamp": "2026-11-18T21:49:20Z"
     }
   ],
   "escalated_list": [
@@ -336,26 +336,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-to-hold-meeting-with-mlas-of-allies-supporting-parties/article71731205.ece",
-      "skip_reason": "This article reports a scheduled (not yet held) consultative meeting between CM Mr. Vijay and coalition/support-party MLAs, sourced entirely from unnamed 'sources.' No executive order, cabinet decisio"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/hc-judges-reference-to-harassment-of-kallakurichi-collector-triggers-call-for-action-against-tvk-mla/article71731408.ece",
-      "skip_reason": "This article is primarily about factional/political manoeuvring and judicial commentary at an awareness programme — not a governance action, executive order, cabinet decision, or policy launch. Justic"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-criticises-tvk-led-government-over-sc-dismissal-of-tns-cauvery-pleas/article71730986.ece",
-      "skip_reason": "This article is an opposition political statement — AIADMK chief Palaniswami's social media post criticising CM Mr. Vijay over the SC's Cauvery dismissal. While the underlying Supreme Court ruling (No"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/palaniswami-slams-state-govt-over-dismissal-of-cauvery-petitions-in-sc/3105752/",
-      "skip_reason": "This article is an opposition political statement by AIADMK's Palaniswami criticising the TVK government — it is factional/political reaction content, not a governance action by the CM Vijay administr"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-holds-consultations-with-mlas-of-tvk-allieson-demands-for-their-constituencies/article71735551.ece",
@@ -895,9 +875,30 @@
       "title": "",
       "url": "https://theprint.in/india/farmer-dies-by-suicide-over-crop-failure-in-tn-oppn-leaders-slam-tvk-govt/3133293/",
       "skip_reason": "This article reports a tragic individual farmer suicide and opposition political condemnation, but contains no governance action by the TVK government — no executive order, scheme launch, cabinet deci"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/udhayanidhi-stalin-expresses-regret-over-double-entendre-remark-against-cm-vijay-mla-tharahai-cuthbert/article71848235.ece",
+      "skip_reason": "This article covers a political controversy — an opposition leader (Udhayanidhi Stalin) making a sexually suggestive remark about CM Mr. Vijay and a Congress MLA, then expressing regret. There is no g"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cpi-leaders-call-on-vijay/article71848875.ece",
+      "skip_reason": "This article describes a courtesy/lobbying meeting where CPI leaders presented requests to CM Mr. Vijay, who gave only a vague assurance to 'look into' the issues. There is no governance action — no e"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/vishwanathan-anand-meets-cm-vijay-to-discuss-hosting-global-chess-tournament-in-chennai/article71848306.ece",
+      "skip_reason": "This article describes a meeting between chess grandmaster Viswanathan Anand and CM Mr. Vijay to discuss hosting a chess tournament — a symbolic/diplomatic meeting with no executive order, cabinet dec"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "5d208f3",
+      "prefix": "agent",
+      "title": "🟢 24 districts declared drought-affected; ₹1,000 crore first-phase relief ordere",
+      "timestamp": "2026-12-23T19:48:40Z"
+    },
     {
       "sha": "e96b6a8",
       "prefix": "agent",
@@ -951,19 +952,13 @@
       "prefix": "agent",
       "title": "🟨 Minister Aadhav Arjuna seeks time till February on 18-village Tiruvannamalai m",
       "timestamp": "2026-12-09T00:38:05Z"
-    },
-    {
-      "sha": "5e00648",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay departs for Norway to attend Nobel Peace Prize ceremony for Ms. P",
-      "timestamp": "2026-12-03T16:23:53Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-23T01:45:06.509984+05:30",
-    "candidates": 5,
-    "published": 0,
-    "escalated": 1,
+    "ts": "2026-12-24T01:18:40.387967+05:30",
+    "candidates": 4,
+    "published": 1,
+    "escalated": 0,
     "errors": 0
   }
 }
