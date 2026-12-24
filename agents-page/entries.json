@@ -1,5 +1,17 @@
 [
   {
+    "title": "🟢 CM inaugurates two hostel buildings at Govt Dental College — 990 students, ₹167.14 cr",
+    "date": "December 24, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 917,
+        "output_tokens": 729,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
     "title": "🟢 24 districts declared drought-affected; ₹1,000 crore first-phase relief ordered for farmers",
     "date": "December 23, 2026",
     "reasoning": {
@@ -163,26 +175,12 @@
   {
     "title": "⚖️ Election petitions filed at Madras HC challenging two TVK bypoll wins",
     "date": "November 23, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 747,
-        "output_tokens": 528,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "⚖️ Supreme Court bars TN government from coercive action against SASTRA over 31.37-acre dispute",
     "date": "November 23, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 860,
-        "output_tokens": 809,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 CM Mr. Vijay meets Renault Group CEO, urges expanded Tamil Nadu investment",

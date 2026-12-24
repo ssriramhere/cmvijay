@@ -1,17 +1,23 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-24T01:18:43.229283+05:30",
-  "candidates_surfaced": 171,
-  "auto_verified": 17,
+  "as_of": "2026-12-25T01:18:07.769698+05:30",
+  "candidates_surfaced": 165,
+  "auto_verified": 16,
   "auto_verified_pct": 10,
-  "escalated": 40,
-  "escalated_pct": 23,
-  "autonomous_commits": 17,
+  "escalated": 37,
+  "escalated_pct": 22,
+  "autonomous_commits": 16,
   "operator_edited": 0,
-  "skipped": 111,
-  "cost_this_month_usd": 8.15,
+  "skipped": 110,
+  "cost_this_month_usd": 7.74,
   "cost_per_published_entry_usd": 0.48,
   "autonomous_commits_list": [
+    {
+      "sha": "e67dde5",
+      "prefix": "agent",
+      "title": "🟢 CM inaugurates two hostel buildings at Govt Dental College — 990 students, ₹16",
+      "timestamp": "2026-12-24T19:48:04Z"
+    },
     {
       "sha": "5d208f3",
       "prefix": "agent",
@@ -125,30 +131,9 @@
       "prefix": "agent",
       "title": "🟢 State sanctions ₹386.91 cr for 1,604 urban infrastructure projects under CMIUD",
       "timestamp": "2026-11-21T20:23:25Z"
-    },
-    {
-      "sha": "9d6e416",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay meets Renault Group CEO, urges expanded Tamil Nadu investment",
-      "timestamp": "2026-11-19T22:02:42Z"
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/collector-files-complaint-against-kallakurichi-tvk-mla/article71736185.ece",
-      "reasoning": "This is a significant political-legal development involving a sitting TVK MLA (C. Arul Vignesh, Kallakurichi) accused of harassing a woman IAS officer (the district Collector), with an active Madras HC petition. However, there is a direct and unresolved factual contradiction between The Hindu's clai"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-speaker-declares-kolathur-constituency-vacant/article71735919.ece",
-      "reasoning": "The core event — Speaker J.C.D. Prabhakar formally declaring Kolathur constituency vacant following the death of TVK MLA V.S. Babu on 19 November 2026 — is confirmed by multiple sources including NDTV, New Indian Express, and Wikipedia. However, the article contains a verifiable factual error in its"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-chief-secretary-did-not-receive-complaint-from-woman-ias-officer-over-kallakurichi-tvk-mlas-alleged-misbehaviour-madras-hc-told/article71733781.ece",
-      "reasoning": "The article is well-corroborated across four outlets (The Hindu, Deccan Herald, The Week, DT Next) and involves a genuine court proceeding with named actors. However, it warrants escalation for three reasons: (1) it is politically sensitive — a ruling TVK MLA is accused of misconduct against a woman"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamizhselvi-named-vice-chairperson-of-cauvery-technical-cell-cum-inter-state-waters-wing/article71738591.ece",
@@ -336,26 +321,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-holds-consultations-with-mlas-of-tvk-allieson-demands-for-their-constituencies/article71735551.ece",
-      "skip_reason": "The article describes a routine consultation meeting between CM Mr. Vijay and alliance/supporting-party MLAs at Pamani Illam on November 23, 2026. While well-sourced (The Hindu and ANI independently c"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Madurai/vck-chief-hails-tvk-govt-for-upholding-dmk-stand-on-dheepathoon-row/article71735516.ece",
-      "skip_reason": "This article is a political speech by VCK MP Thirumavalavan at a public demonstration, praising the TVK government's stance on the Thirupparankundram dheepathoon dispute. While the underlying Supreme "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/what-stands-atop-thiruparankundram-hill-is-a-survey-pillar-ascertains-tn-government-report/article71735742.ece",
-      "skip_reason": "This article reports a Tamil Nadu government survey report confirming the nature of a pillar atop Thiruparankundram hill as a British-era Great Trigonometrical Survey (GTS) pillar — a technical findin"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/implement-sc-order-on-thirupparankundram-deepam-lighting-annamalai-urges-tvk-government/article71734339.ece",
-      "skip_reason": "This article is an opposition political statement by K. Annamalai urging the TVK government to comply with a Supreme Court order — it is not a governance action by the TVK government itself. The under"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/cities/Madurai/residents-accuse-tvk-man-of-demanding-party-fund-to-give-drinking-water-connection/article71739145.ece",
@@ -890,9 +855,30 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/vishwanathan-anand-meets-cm-vijay-to-discuss-hosting-global-chess-tournament-in-chennai/article71848306.ece",
       "skip_reason": "This article describes a meeting between chess grandmaster Viswanathan Anand and CM Mr. Vijay to discuss hosting a chess tournament — a symbolic/diplomatic meeting with no executive order, cabinet dec"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-condemns-murder-of-woman-in-coimbatore-annamalai-questions-functioning-of-singappen-force/article71852247.ece",
+      "skip_reason": "This article reports opposition politicians (PMK's Anbumani Ramadoss and K. Annamalai) issuing condemnation statements about a Coimbatore woman's murder and questioning the Singappen force. There is n"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-allies-to-file-breach-of-privilege-notice-with-speaker-against-udhayanidhi-over-double-entendre-remark/article71852335.ece",
+      "skip_reason": "This article covers a factional political controversy — TVK allies announcing a breach of privilege notice against Opposition Leader Udhayanidhi Stalin over a double-entendre remark at a Christmas eve"
+    },
+    {
+      "title": "",
+      "url": "https://theprint.in/india/cm-vijay-leaders-pay-tributes-to-mgr-periyar/3135139/",
+      "skip_reason": "This article covers CM Mr. Vijay paying ceremonial tributes to MGR and Periyar on their death anniversaries (December 24 — Periyar's 53rd death anniversary confirmed via web search). There is no gover"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "e67dde5",
+      "prefix": "agent",
+      "title": "🟢 CM inaugurates two hostel buildings at Govt Dental College — 990 students, ₹16",
+      "timestamp": "2026-12-24T19:48:04Z"
+    },
     {
       "sha": "5d208f3",
       "prefix": "agent",
@@ -946,16 +932,10 @@
       "prefix": "agent",
       "title": "🟢 CM Mr. Vijay inspects Cheyyar SIPCOT SEZ — 55+ firms, 33,700 workers reviewed",
       "timestamp": "2026-12-09T00:38:07Z"
-    },
-    {
-      "sha": "2d65a6f",
-      "prefix": "agent",
-      "title": "🟨 Minister Aadhav Arjuna seeks time till February on 18-village Tiruvannamalai m",
-      "timestamp": "2026-12-09T00:38:05Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-24T01:18:40.387967+05:30",
+    "ts": "2026-12-25T01:18:04.519299+05:30",
     "candidates": 4,
     "published": 1,
     "escalated": 0,
