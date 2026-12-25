@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-25T01:18:07.769698+05:30",
-  "candidates_surfaced": 165,
+  "as_of": "2026-12-26T01:05:55.590054+05:30",
+  "candidates_surfaced": 162,
   "auto_verified": 16,
   "auto_verified_pct": 10,
-  "escalated": 37,
-  "escalated_pct": 22,
+  "escalated": 34,
+  "escalated_pct": 21,
   "autonomous_commits": 16,
   "operator_edited": 0,
   "skipped": 110,
-  "cost_this_month_usd": 7.74,
-  "cost_per_published_entry_usd": 0.48,
+  "cost_this_month_usd": 7.45,
+  "cost_per_published_entry_usd": 0.47,
   "autonomous_commits_list": [
     {
       "sha": "e67dde5",
@@ -134,26 +134,6 @@
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamizhselvi-named-vice-chairperson-of-cauvery-technical-cell-cum-inter-state-waters-wing/article71738591.ece",
-      "reasoning": "The article is a genuine governance action — a Government Order from the Water Resources Department appointing T. Tamizhselvi as vice-chairperson of the Cauvery Technical Cell-cum-Inter-State Waters Wing — and is corroborated by a second Hindu article (Nov 18) and an X post by journalist Vignesh The"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-police-register-fir-against-kallakurichi-tvk-mla-for-misbehaving-with-woman-ias-officer-madras-hc-told/article71737381.ece",
-      "reasoning": "The core facts are well-verified across multiple whitelisted sources (The Hindu, The News Minute, NDTV, ANI): an FIR was registered on 2026-11-23/24 against Kallakurichi TVK MLA C. Arul Vignesh for alleged sexual harassment of a woman IAS officer (District Collector), the Madras HC intervened, Justi"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-urges-tamil-nadu-government-to-act-against-kallakurichi-tvk-mla-over-messages-to-collector/article71737120.ece",
-      "reasoning": "The article is well-sourced and corroborated by at least four major outlets (Indian Express, Deccan Herald, Times of India, The Print), confirming an FIR under BNS Section 75 against TVK MLA C. Arul Vignesh and active Madras HC oversight. No existing site entry exists, so there is no duplication ris"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/fir-registered-on-charges-of-kallakkurichi-tvk-mla-sending-obscene-message-to-collector-govt/3107353/",
-      "reasoning": "The FIR registration against TVK MLA C Arul Vignesh is confirmed by four independent outlets (ThePrint/PTI, NDTV, Rediff, Times of India), so the core facts are solid. However, escalation is warranted for three reasons: (1) This is politically sensitive — it involves a sitting MLA from CM Mr. Vijay'"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-summoned-for-questioning-in-harassment-case/article71742298.ece",
@@ -318,24 +298,14 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-has-succumbed-to-pressure-from-governor-says-anbumani/article71845502.ece",
       "reasoning": "The article is an opposition political statement (PMK's Anbumani criticising the TVK government), but the underlying governance event it references — the TVK government's Madras High Court submission agreeing to include a UGC nominee in VC search committees, reversing a long-standing policy position"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/chief-minister-vijays-porur-land-does-not-require-noc-at-all-asserts-tamil-nadu-housing-board-but-how-explained/article71852694.ece",
+      "reasoning": "The article is well-corroborated across three outlets (The Hindu, LiveMint, New Indian Express) and the core facts are consistent: a Madras HC single judge made adverse observations on Dec 15 about TNHB expediting CM Mr. Vijay's personal NOC application, the Division Bench on Dec 22 refused to stay "
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Madurai/residents-accuse-tvk-man-of-demanding-party-fund-to-give-drinking-water-connection/article71739145.ece",
-      "skip_reason": "This article reports a local-level allegation — a single TVK ward functionary in Tirunelveli allegedly demanding 'party fund' from residents before facilitating drinking water connections. While the i"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Madurai/tncc-president-manickam-tagore-demands-legal-action-against-tvk-mla/article71737123.ece",
-      "skip_reason": "This article is a political demand by TNCC president Manickam Tagore (an opposition Congress MP) calling on the Tamil Nadu government to take legal action against TVK MLA Arul Vignesh. It is a politic"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/palaniswami-says-kallakurichi-collector-lodged-plaint-against-tvk-mla-seeks-legislators-arrest/3107356/",
-      "skip_reason": "This article is an opposition political statement by AIADMK's Palaniswami demanding arrest of a TVK MLA and a CBI probe — it is factional/political manoeuvring, not a governance action by the TVK gove"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-water-dispute-with-karnataka-palaniswami-dhinakaran-criticise-tvk-government/article71741699.ece",
@@ -870,6 +840,21 @@
       "title": "",
       "url": "https://theprint.in/india/cm-vijay-leaders-pay-tributes-to-mgr-periyar/3135139/",
       "skip_reason": "This article covers CM Mr. Vijay paying ceremonial tributes to MGR and Periyar on their death anniversaries (December 24 — Periyar's 53rd death anniversary confirmed via web search). There is no gover"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
+      "skip_reason": "This article reports on CM Mr. Vijay's invitation letters to southern state Chief Ministers for the Vettri Tamil Nadu Thiruvizha cultural festival (Jan 12–14, 2027, Madurai) and Karnataka CM Shivakuma"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/nainar-nagenthran-slams-tvk-government-over-deteriorating-law-and-order-in-tamil-nadu/article71855983.ece",
+      "skip_reason": "This article is an opposition press conference by BJP Tamil Nadu president Nainar Nagenthran criticising the TVK government's law-and-order record. It contains no governance action — no executive orde"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-questions-cm-vijays-silence-on-issues-concerning-rights-of-tamil-nadu/article71855525.ece",
+      "skip_reason": "This article records a purely oppositional political statement by DMK president M.K. Stalin criticising CM Mr. Vijay's inaction on three issues (Christian convert reservation, university autonomy, Cau"
     }
   ],
   "recent_commits": [
@@ -935,10 +920,10 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-25T01:18:04.519299+05:30",
+    "ts": "2026-12-26T01:05:53.797463+05:30",
     "candidates": 4,
-    "published": 1,
-    "escalated": 0,
+    "published": 0,
+    "escalated": 1,
     "errors": 0
   }
 }
