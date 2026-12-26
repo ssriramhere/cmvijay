@@ -1,16 +1,16 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-26T01:05:55.590054+05:30",
-  "candidates_surfaced": 162,
-  "auto_verified": 16,
+  "as_of": "2026-12-27T00:08:27.838535+05:30",
+  "candidates_surfaced": 151,
+  "auto_verified": 15,
   "auto_verified_pct": 10,
-  "escalated": 34,
-  "escalated_pct": 21,
-  "autonomous_commits": 16,
+  "escalated": 28,
+  "escalated_pct": 19,
+  "autonomous_commits": 15,
   "operator_edited": 0,
-  "skipped": 110,
-  "cost_this_month_usd": 7.45,
-  "cost_per_published_entry_usd": 0.47,
+  "skipped": 106,
+  "cost_this_month_usd": 6.77,
+  "cost_per_published_entry_usd": 0.45,
   "autonomous_commits_list": [
     {
       "sha": "e67dde5",
@@ -134,36 +134,6 @@
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-summoned-for-questioning-in-harassment-case/article71742298.ece",
-      "reasoning": "Two whitelisted/credible sources (The Hindu, The News Minute) corroborate the core facts: FIR registered against TVK MLA C. Arul Vignesh for harassing a woman IAS officer (District Collector J.E. Padmaja), summons served on Nov 25, Madras HC directing the investigation, and the National Commission f"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/hc-refuses-to-reject-two-election-petitions-related-to-manamadurai-and-lalgudi-constituencies/article71743706.ece",
-      "reasoning": "The article is well-sourced and corroborated by two whitelisted outlets (The Hindu and Times of India), with consistent facts across both. The Manamadurai case is directly relevant to cmvijay.ai — a TVK MLA's (D. Elangovan) Assembly seat is under active legal challenge, which has governance implicat"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-police-serve-summons-on-tvk-mla/article71741206.ece",
-      "reasoning": "The core facts are well-verified across four independent outlets (The Hindu, Deccan Chronicle, India Today, The Week): Kallakurichi All Women Police served summons on TVK MLA C. Arul Vignesh on 2026-11-25 over a harassment complaint by a woman IAS officer, with the POSH Act invoked and the Madras HC"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-case-internal-complaints-committee-has-been-constituted-madras-high-court-told/article71741836.ece",
-      "reasoning": "The core facts are well-corroborated across three independent sources (The Hindu, New Indian Express, The South First): the Tamil Nadu government issued a G.O. constituting a four-member ICC under the POSH Act to investigate a sexual harassment complaint against Kallakurichi TVK MLA C. Arul Vignesh,"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-constitutes-4-member-panel-to-inquire-into-complaint-against-kallakurichi-tvk-mla/article71742275.ece",
-      "reasoning": "The core facts are well-verified across multiple credible sources (two The Hindu articles, NDTV, The South First, India Today): a 4-member ICC was constituted by GO dated November 24, 2026, to investigate a sexual harassment complaint by a woman IAS officer against Kallakurichi TVK MLA C. Arul Vigne"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-set-to-ink-70-mous-for-investments-to-the-tune-of-over-50000-crore/article71739635.ece",
-      "reasoning": "The candidate article is a pre-event piece from The Hindu (published morning of Nov 25, 2026) citing 'sources' for 70 MoUs / ₹50,000 crore at the 2nd VETTRI Investment and Conversion Conclave. Post-event reporting from multiple corroborating sources (UNI India, Utkarsh/current affairs aggregator, Bu"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-to-hear-contempt-pleas-in-thirupparankundram-deepathoon-lamp-lighting-row-on-november-27-2026/article71745742.ece",
@@ -306,31 +276,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-water-dispute-with-karnataka-palaniswami-dhinakaran-criticise-tvk-government/article71741699.ece",
-      "skip_reason": "This article is squarely about opposition political criticism — AIADMK's Palaniswami and AMMK's Dhinakaran attacking the TVK government over the Karnataka water dispute. While the underlying Karnataka"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/bjp-accuses-tamil-nadu-government-india-bloc-of-contempt-in-thirupparankundram-issue/article71741932.ece",
-      "skip_reason": "This article is a BJP press conference statement by MP Sudhanshu Trivedi making political accusations against the Tamil Nadu government and the INDIA alliance — characterising their actions as driven "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/udhayanidhi-stalin-submits-petition-to-tamil-nadu-dgp-demanding-arrest-of-kallakurichi-and-thuraiyur-tvk-mlas/article71741706.ece",
-      "skip_reason": "This article reports on an opposition political action — Leader of Opposition Udhayanidhi Stalin (DMK) submitting a petition to the Tamil Nadu DGP demanding arrest of two TVK MLAs and CBI transfer of "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/before-arohara-for-tamil-nadu-cm-vijay-two-eminent-musicians-composed-ragas-in-praise-of-jayalalithaa/article71738102.ece",
-      "skip_reason": "This article is a piece of political and cultural commentary — it contextualises the 'Arohara' chant controversy by drawing historical parallels to musical tributes made to former CM Jayalalithaa. The"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/kallakurichi-mla-row-udhayanidhi-stalin-submits-complaint-to-dgp-demands-arrest-cbi-probe/3108409/",
-      "skip_reason": "This article documents an opposition political action — DMK Leader of Opposition Udhayanidhi Stalin filing a complaint with the TN DGP against a TVK MLA. While the underlying incident (alleged harassm"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/pil-filed-in-madras-hc-seeking-cbi-probe-into-400-crore-schools-fraud-case/article71747075.ece",
@@ -855,6 +800,11 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-questions-cm-vijays-silence-on-issues-concerning-rights-of-tamil-nadu/article71855525.ece",
       "skip_reason": "This article records a purely oppositional political statement by DMK president M.K. Stalin criticising CM Mr. Vijay's inaction on three issues (Christian convert reservation, university autonomy, Cau"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece",
+      "skip_reason": "This article covers an internal TVK party organisational error — the erroneous inclusion of a deceased former MLA and an AMMK functionary in a party office-bearers list. While embarrassing and politic"
     }
   ],
   "recent_commits": [
@@ -920,10 +870,10 @@
     }
   ],
   "last_run": {
-    "ts": "2026-12-26T01:05:53.797463+05:30",
-    "candidates": 4,
+    "ts": "2026-12-27T00:08:26.408930+05:30",
+    "candidates": 1,
     "published": 0,
-    "escalated": 1,
+    "escalated": 0,
     "errors": 0
   }
 }
