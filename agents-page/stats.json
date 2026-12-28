@@ -1,17 +1,29 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-28T00:14:08.953824+05:30",
-  "candidates_surfaced": 145,
+  "as_of": "2026-12-29T05:13:09.644308+05:30",
+  "candidates_surfaced": 140,
   "auto_verified": 15,
-  "auto_verified_pct": 10,
-  "escalated": 25,
+  "auto_verified_pct": 11,
+  "escalated": 24,
   "escalated_pct": 17,
   "autonomous_commits": 15,
   "operator_edited": 0,
-  "skipped": 103,
-  "cost_this_month_usd": 6.42,
-  "cost_per_published_entry_usd": 0.43,
+  "skipped": 99,
+  "cost_this_month_usd": 6.12,
+  "cost_per_published_entry_usd": 0.41,
   "autonomous_commits_list": [
+    {
+      "sha": "4e2ef43",
+      "prefix": "agent",
+      "title": "🟨 CM Mr. Vijay to lead all-party TN delegation to PM Modi on Mekedatu dam",
+      "timestamp": "2026-12-28T23:43:06Z"
+    },
+    {
+      "sha": "cbb19af",
+      "prefix": "agent",
+      "title": "🟨 TN all-party meeting adopts unanimous resolution against Mekedatu; CM Mr. Vija",
+      "timestamp": "2026-12-28T23:43:05Z"
+    },
     {
       "sha": "aec6c55",
       "prefix": "agent",
@@ -119,31 +131,9 @@
       "prefix": "agent",
       "title": "⚖️ Supreme Court bars TN government from coercive action against SASTRA over 31.",
       "timestamp": "2026-11-24T01:35:43Z"
-    },
-    {
-      "sha": "a7d9d3a",
-      "prefix": "agent",
-      "title": "⚖️ Election petitions filed at Madras HC challenging two TVK bypoll wins",
-      "timestamp": "2026-11-24T01:35:43Z"
-    },
-    {
-      "sha": "a375ba7",
-      "prefix": "agent",
-      "title": "🟢 TASMAC mandates digital-only payment for liquor purchases above ₹1,000",
-      "timestamp": "2026-11-22T20:37:36Z"
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-ias-officer/article71751055.ece",
-      "reasoning": "The arrest of Kallakurichi TVK MLA C. Arul Vignesh on November 27, 2026 is a confirmed, significant political-governance development corroborated by two independent whitelisted sources (The Hindu and The Statesman). The site state shows no existing entry on this event, so there is no duplication. Ho"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-deepathoon-row-tamil-nadu-governor-arlekar-seeks-cm-vijays-report/article71744124.ece",
-      "reasoning": "The core facts are well-corroborated across The Hindu, Rediff/PTI, Times Now, and SC Observer: Governor Arlekar did invoke Article 167(b) on November 25, 2026, seeking a report from CM Mr. Vijay on non-compliance with the Supreme Court's November 20 Thirupparankundram deepathoon order. However, esca"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece",
@@ -258,49 +248,14 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/chief-minister-vijays-porur-land-does-not-require-noc-at-all-asserts-tamil-nadu-housing-board-but-how-explained/article71852694.ece",
       "reasoning": "The article is well-corroborated across three outlets (The Hindu, LiveMint, New Indian Express) and the core facts are consistent: a Madras HC single judge made adverse observations on Dec 15 about TNHB expediting CM Mr. Vijay's personal NOC application, the Division Bench on Dec 22 refused to stay "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
+      "reasoning": "The core facts are well-verified across four independent outlets (The Hindu, New Indian Express, Deccan Herald, Rediff): CM Mr. Vijay chaired an all-party meeting on 2026-12-28 that unanimously adopted a resolution opposing the Mekedatu dam and resolved to send a delegation to PM Modi. However, esca"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-acted-against-hindus-says-bjp/article71751066.ece",
-      "skip_reason": "This article is squarely opposition political rhetoric — a BJP president's social media statement characterizing the TN government as 'anti-Sanatan', paired with PM Modi's symbolic Lord Murugan tweet."
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-vijay-led-govt-brought-unprecedented-threats-to-tamil-nadus-traditions-religious-harmony-and-state-rights-says-stalin/article71751796.ece",
-      "skip_reason": "This article is an opposition political statement by DMK president M.K. Stalin criticising the Vijay government over the Thirupparankundram/Deepathoon Supreme Court row. It contains no governance acti"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-to-take-legal-action-over-ai-generated-video/article71747931.ece",
-      "skip_reason": "This article describes a DMK Chennai Mayor (R. Priya) accusing TVK's 'Vulgar Warriors' of circulating an AI-generated deepfake video and announcing legal action via a social media post. There is no go"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-seeks-action-against-those-who-pressured-ias-officer-to-settle-harassment-complaint-against-tvk-mla/article71750977.ece",
-      "skip_reason": "This article is an opposition political statement — DMK president M.K. Stalin's X post criticising the TVK government's handling of the Arul Vignesh harassment case. While the underlying MLA arrest is"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Madurai/congress-mp-says-kallakurichi-mla-issue-is-a-setback-to-tvk-govt/article71747682.ece",
-      "skip_reason": "This article is a political reaction statement by Congress MP Karti Chidambaram criticising the TVK government's handling of the Kallakurichi MLA harassment case — it contains no governance action, ex"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/traffic-disrupted-as-truck-carrying-liquor-overturns-on-orr-near-avadi/article71750238.ece",
-      "skip_reason": "This article reports a road accident — a TASMAC liquor truck overturning on the Outer Ring Road near Avadi, injuring four people and causing a traffic jam. It is a routine road incident report with no"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-honours-former-ministers-vv-swaminathan-hv-hande-on-their-centenaries/article71749883.ece",
-      "skip_reason": "This article describes a ceremonial felicitation event at the Secretariat where CM Mr. Vijay honoured two centenarian former ministers — a gesture of respect with no governance action, executive order"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-govt-has-acquired-only-24-of-land-required-for-railway-projects-ashwini-vaishnav/article71747955.ece",
-      "skip_reason": "This article reports a statement made by Union Railways Minister Ashwini Vaishnaw — a BJP Central government minister — at a BJP party event (Constitution Day), criticising the TVK state government's "
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-calls-tvk-kallakurichi-mlas-arrest-a-victory-for-aiadmks-sustained-agitations/article71753633.ece",
@@ -775,9 +730,41 @@
       "title": "",
       "url": "https://theprint.in/india/vice-president-in-andamans-to-inaugurate-tourism-fest-dweepotsav-on-sunday/3137339/",
       "skip_reason": "This article covers the Vice-President of India inaugurating a tourism festival in the Andaman & Nicobar Islands, a Union Territory governed by a Lieutenant Governor — entirely outside Tamil Nadu's ju"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
+      "skip_reason": "This article covers a formal breach-of-privilege petition submitted by 13 TVK women MLAs to the Speaker against opposition leader Udhayanidhi Stalin over remarks made about Congress MLA Tharahai Cuthb"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/premallatha-seeks-memorial-for-vijayakant-in-madurai-on-third-death-anniversary/article71865649.ece",
+      "skip_reason": "This article covers a DMDK party commemorative procession and Premallatha's demand for a Vijayakant memorial in Madurai — an opposition party's symbolic/memorial event with no governance action by the"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/governor-gives-away-degrees-to-5495-graduands-at-vels-institutes-17th-convocation/article71865848.ece",
+      "skip_reason": "This article covers a private university (Vels Institute / VISTAS) convocation ceremony presided over by the Governor in his ceremonial capacity as Chancellor of universities — not in any executive or"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/cve-shanmugam-accuses-edappadi-palaniswami-of-riding-two-horses-with-dmk-and-tvk/article71864251.ece",
+      "skip_reason": "This article covers intra-AIADMK factional politics — specifically C.Ve. Shanmugam accusing opposition leader Edappadi Palaniswami of political double-dealing with DMK and TVK. There is no governance "
     }
   ],
   "recent_commits": [
+    {
+      "sha": "4e2ef43",
+      "prefix": "agent",
+      "title": "🟨 CM Mr. Vijay to lead all-party TN delegation to PM Modi on Mekedatu dam",
+      "timestamp": "2026-12-28T23:43:06Z"
+    },
+    {
+      "sha": "cbb19af",
+      "prefix": "agent",
+      "title": "🟨 TN all-party meeting adopts unanimous resolution against Mekedatu; CM Mr. Vija",
+      "timestamp": "2026-12-28T23:43:05Z"
+    },
     {
       "sha": "aec6c55",
       "prefix": "agent",
@@ -825,25 +812,13 @@
       "prefix": "agent",
       "title": "✅ TVK govt's maiden Budget allocates ₹812 cr for brides' gold, ₹560 cr for newbo",
       "timestamp": "2026-12-15T11:19:29Z"
-    },
-    {
-      "sha": "a46648f",
-      "prefix": "agent",
-      "title": "⚖️ Madras HC dismisses election petitions against TVK MLA in Tiruvallur, DMK MLA",
-      "timestamp": "2026-12-13T05:31:36Z"
-    },
-    {
-      "sha": "2f2401f",
-      "prefix": "agent",
-      "title": "✅ Pongal 2027 free dhotis and sarees: 50% of 1.77 crore units produced, Minister",
-      "timestamp": "2026-12-10T04:55:08Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-28T00:14:05.811563+05:30",
-    "candidates": 4,
-    "published": 1,
-    "escalated": 0,
+    "ts": "2026-12-29T05:13:06.059226+05:30",
+    "candidates": 7,
+    "published": 2,
+    "escalated": 1,
     "errors": 0
   }
 }

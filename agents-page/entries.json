@@ -1,5 +1,29 @@
 [
   {
+    "title": "🟨 TN all-party meeting adopts unanimous resolution against Mekedatu; CM Mr. Vijay to lead PM delegation",
+    "date": "December 28, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 912,
+        "output_tokens": 862,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
+    "title": "🟨 CM Mr. Vijay to lead all-party TN delegation to PM Modi on Mekedatu dam",
+    "date": "December 28, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 880,
+        "output_tokens": 1093,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
     "title": "🟢 CM inaugurates two hostel buildings at Govt Dental College — 990 students, ₹167.14 cr",
     "date": "December 24, 2026",
     "reasoning": {
@@ -146,26 +170,12 @@
   {
     "title": "🟢 CM reviews rainfall deficit; issues six-point directive, allocates ₹13.26 cr for fodder",
     "date": "November 27, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 777,
-        "output_tokens": 669,
-        "cache_read_tokens": 0,
-        "cache_creation_tokens": 1373
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "⚖️ Madras HC refuses to dismiss election petition against CM Mr. Vijay's Perambur win",
     "date": "November 27, 2026",
-    "reasoning": {
-      "drafter_usage": {
-        "input_tokens": 1062,
-        "output_tokens": 996,
-        "cache_read_tokens": 1373,
-        "cache_creation_tokens": 0
-      }
-    }
+    "reasoning": null
   },
   {
     "title": "🟢 148 houses inaugurated at Krishnagiri Sri Lankan Tamil camp; cash assistance enhanced for 56,638 beneficiaries",
