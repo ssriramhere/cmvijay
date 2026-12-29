@@ -1,5 +1,29 @@
 [
   {
+    "title": "🟢 Tamil Nadu declares all 38 districts drought-affected; ₹6,000 cr relief and employment funds mobilised",
+    "date": "December 29, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 880,
+        "output_tokens": 818,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
+    "title": "🟢 CM Mr. Vijay inaugurates 14 projects worth ₹418.64 cr in Tirunelveli; lays 44 foundation stones",
+    "date": "December 29, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 956,
+        "output_tokens": 856,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
     "title": "🟨 TN all-party meeting adopts unanimous resolution against Mekedatu; CM Mr. Vijay to lead PM delegation",
     "date": "December 28, 2026",
     "reasoning": {

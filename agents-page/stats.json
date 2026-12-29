@@ -1,17 +1,29 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-29T05:13:09.644308+05:30",
-  "candidates_surfaced": 140,
-  "auto_verified": 15,
-  "auto_verified_pct": 11,
+  "as_of": "2026-12-30T02:36:56.628727+05:30",
+  "candidates_surfaced": 142,
+  "auto_verified": 17,
+  "auto_verified_pct": 12,
   "escalated": 24,
   "escalated_pct": 17,
-  "autonomous_commits": 15,
+  "autonomous_commits": 17,
   "operator_edited": 0,
   "skipped": 99,
-  "cost_this_month_usd": 6.12,
-  "cost_per_published_entry_usd": 0.41,
+  "cost_this_month_usd": 6.29,
+  "cost_per_published_entry_usd": 0.37,
   "autonomous_commits_list": [
+    {
+      "sha": "ff74c85",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay inaugurates 14 projects worth ₹418.64 cr in Tirunelveli; lays 44",
+      "timestamp": "2026-12-29T21:06:52Z"
+    },
+    {
+      "sha": "8902f94",
+      "prefix": "agent",
+      "title": "🟢 Tamil Nadu declares all 38 districts drought-affected; ₹6,000 cr relief and em",
+      "timestamp": "2026-12-29T21:06:52Z"
+    },
     {
       "sha": "4e2ef43",
       "prefix": "agent",
@@ -119,26 +131,9 @@
       "prefix": "agent",
       "title": "🟢 148 houses inaugurated at Krishnagiri Sri Lankan Tamil camp; cash assistance e",
       "timestamp": "2026-11-26T22:54:47Z"
-    },
-    {
-      "sha": "d7b6a69",
-      "prefix": "agent",
-      "title": "🟢 Home Dept. G.O. withdraws 600 protest cases against farmers and teachers",
-      "timestamp": "2026-11-25T23:05:36Z"
-    },
-    {
-      "sha": "5454b33",
-      "prefix": "agent",
-      "title": "⚖️ Supreme Court bars TN government from coercive action against SASTRA over 31.",
-      "timestamp": "2026-11-24T01:35:43Z"
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece",
-      "reasoning": "The article is well-sourced from The Hindu (a credible outlet) and corroborated by an earlier The Hindu article from October 25, 2026, confirming the same underlying facts (September letter to AAI on Cheyyur/Gummidipoondi pre-feasibility). T.V. Somanathan's role as Cabinet Secretary is independently"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-to-move-supreme-court-against-order-dismissing-his-plea-to-reject-election-petition-madras-hc-told/article71768216.ece",
@@ -253,19 +248,14 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
       "reasoning": "The core facts are well-verified across four independent outlets (The Hindu, New Indian Express, Deccan Herald, Rediff): CM Mr. Vijay chaired an all-party meeting on 2026-12-28 that unanimously adopted a resolution opposing the Mekedatu dam and resolved to send a delegation to PM Modi. However, esca"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-to-travel-to-davos-in-jan-to-attend-world-economic-forum-conclave/article71867716.ece",
+      "reasoning": "The article is well-corroborated by at least four independent outlets (NDTV, ET Davos/TOI, DTNext, LiveChennai) and the core facts (WEF dates Jan 18–22, departure Jan 16, return Jan 24) are consistent across sources. However, two escalation triggers apply: (1) The primacy claim — 'first TN CM to att"
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-calls-tvk-kallakurichi-mlas-arrest-a-victory-for-aiadmks-sustained-agitations/article71753633.ece",
-      "skip_reason": "This article is purely opposition political commentary — AIADMK leader Palaniswami claiming the arrest of TVK MLA C. Arul Vignesh (Kallakurichi) as a 'victory' for AIADMK agitations. The underlying ev"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/thirupparankundram-row-palaniswami-condemns-tvk-led-govt-over-supreme-courts-remarks/article71753623.ece",
-      "skip_reason": "This article is about AIADMK general secretary Edappadi K. Palaniswami posting on X to condemn the TVK government — it is opposition political commentary, not a governance action. The underlying event"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-has-betrayed-tns-interests-on-delimitation-aadhav-arjuna/article71758481.ece",
@@ -750,9 +740,31 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/cve-shanmugam-accuses-edappadi-palaniswami-of-riding-two-horses-with-dmk-and-tvk/article71864251.ece",
       "skip_reason": "This article covers intra-AIADMK factional politics — specifically C.Ve. Shanmugam accusing opposition leader Edappadi Palaniswami of political double-dealing with DMK and TVK. There is no governance "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-criticises-tvk-led-government-for-announcing-drought-relief-without-doing-proper-homework/article71869154.ece",
+      "skip_reason": "This article is purely an opposition political reaction — AIADMK general secretary Edappadi K. Palaniswami and AMMK's T.T.V. Dhinakaran criticising the TVK government's drought relief announcement. Th"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/cities/Madurai/madurai-corporation-council-condemns-tvk-led-govt-over-three-day-pongal-event/article71868053.ece",
+      "skip_reason": "This article covers a Madurai Corporation council condemnation resolution and a threat to wave black flags at Karnataka CM Shivakumar — both are political symbolism and opposition theatre with no gove"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "ff74c85",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay inaugurates 14 projects worth ₹418.64 cr in Tirunelveli; lays 44",
+      "timestamp": "2026-12-29T21:06:52Z"
+    },
+    {
+      "sha": "8902f94",
+      "prefix": "agent",
+      "title": "🟢 Tamil Nadu declares all 38 districts drought-affected; ₹6,000 cr relief and em",
+      "timestamp": "2026-12-29T21:06:52Z"
+    },
     {
       "sha": "4e2ef43",
       "prefix": "agent",
@@ -800,23 +812,11 @@
       "prefix": "agent",
       "title": "🟢 CM Mr. Vijay's maiden Nilgiris visit — ₹167 cr in projects, ₹55 cr welfare to",
       "timestamp": "2026-12-18T18:41:30Z"
-    },
-    {
-      "sha": "9ff364a",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay writes to Gadkari seeking permanent restoration of NH-181 ghat ro",
-      "timestamp": "2026-12-17T18:53:11Z"
-    },
-    {
-      "sha": "faad615",
-      "prefix": "agent",
-      "title": "✅ TVK govt's maiden Budget allocates ₹812 cr for brides' gold, ₹560 cr for newbo",
-      "timestamp": "2026-12-15T11:19:29Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-29T05:13:06.059226+05:30",
-    "candidates": 7,
+    "ts": "2026-12-30T02:36:52.846299+05:30",
+    "candidates": 5,
     "published": 2,
     "escalated": 1,
     "errors": 0
