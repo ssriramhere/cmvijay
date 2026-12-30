@@ -1,5 +1,53 @@
 [
   {
+    "title": "✅ Pongal 2027: ₹1,000 cash + gift hampers announced for 2.26 crore ration card families",
+    "date": "December 30, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 801,
+        "output_tokens": 809,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
+    "title": "🟢 CM Mr. Vijay redesignates Aadhav Arjuna to Municipal Administration, Public Works and Sports Development",
+    "date": "December 30, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 752,
+        "output_tokens": 821,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
+    "title": "⚖️ Madras HC issues notices to TN government and TASMAC over bars-near-liquor-shops rule",
+    "date": "December 30, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 814,
+        "output_tokens": 561,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
+    "title": "🟢 CM Mr. Vijay directs repatriation coordination after seafarer killed in Hormuz drone attack",
+    "date": "December 30, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 806,
+        "output_tokens": 726,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
     "title": "🟢 Tamil Nadu declares all 38 districts drought-affected; ₹6,000 cr relief and employment funds mobilised",
     "date": "December 29, 2026",
     "reasoning": {
@@ -887,6 +935,18 @@
     "title": "🟢 Cabinet expanded to 35; Congress joins TN government after 59 years",
     "date": "May 21, 2026",
     "reasoning": null
+  },
+  {
+    "title": "🟢 CM Mr. Vijay appoints two Special Advisers via G.O. — disclosed only through RTI",
+    "date": "May 21, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 756,
+        "output_tokens": 642,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
   },
   {
     "title": "⚖️ Madras HC backs TASMAC closure decision; calls it \\'good\\'",

@@ -1,17 +1,47 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-30T02:36:56.628727+05:30",
-  "candidates_surfaced": 142,
-  "auto_verified": 17,
-  "auto_verified_pct": 12,
+  "as_of": "2026-12-31T05:15:24.121557+05:30",
+  "candidates_surfaced": 147,
+  "auto_verified": 22,
+  "auto_verified_pct": 15,
   "escalated": 24,
-  "escalated_pct": 17,
-  "autonomous_commits": 17,
+  "escalated_pct": 16,
+  "autonomous_commits": 22,
   "operator_edited": 0,
   "skipped": 99,
-  "cost_this_month_usd": 6.29,
-  "cost_per_published_entry_usd": 0.37,
+  "cost_this_month_usd": 6.52,
+  "cost_per_published_entry_usd": 0.3,
   "autonomous_commits_list": [
+    {
+      "sha": "3d252d9",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay directs repatriation coordination after seafarer killed in Hormuz",
+      "timestamp": "2026-12-30T23:45:21Z"
+    },
+    {
+      "sha": "a434701",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay appoints two Special Advisers via G.O. — disclosed only through R",
+      "timestamp": "2026-12-30T23:45:21Z"
+    },
+    {
+      "sha": "242102d",
+      "prefix": "agent",
+      "title": "⚖️ Madras HC issues notices to TN government and TASMAC over bars-near-liquor-sh",
+      "timestamp": "2026-12-30T23:45:21Z"
+    },
+    {
+      "sha": "01f9dff",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay redesignates Aadhav Arjuna to Municipal Administration, Public Wo",
+      "timestamp": "2026-12-30T23:45:20Z"
+    },
+    {
+      "sha": "e1a2116",
+      "prefix": "agent",
+      "title": "✅ Pongal 2027: ₹1,000 cash + gift hampers announced for 2.26 crore ration card f",
+      "timestamp": "2026-12-30T23:45:20Z"
+    },
     {
       "sha": "ff74c85",
       "prefix": "agent",
@@ -101,36 +131,6 @@
       "prefix": "agent",
       "title": "🟢 CM Mr. Vijay inspects Cheyyar SIPCOT SEZ — 55+ firms, 33,700 workers reviewed",
       "timestamp": "2026-12-09T00:38:07Z"
-    },
-    {
-      "sha": "2d65a6f",
-      "prefix": "agent",
-      "title": "🟨 Minister Aadhav Arjuna seeks time till February on 18-village Tiruvannamalai m",
-      "timestamp": "2026-12-09T00:38:05Z"
-    },
-    {
-      "sha": "5e00648",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay departs for Norway to attend Nobel Peace Prize ceremony for Ms. P",
-      "timestamp": "2026-12-03T16:23:53Z"
-    },
-    {
-      "sha": "c85a8e3",
-      "prefix": "agent",
-      "title": "⚖️ Madras HC refuses to dismiss election petition against CM Mr. Vijay's Perambu",
-      "timestamp": "2026-11-27T22:36:15Z"
-    },
-    {
-      "sha": "612cfc9",
-      "prefix": "agent",
-      "title": "🟢 CM reviews rainfall deficit; issues six-point directive, allocates ₹13.26 cr f",
-      "timestamp": "2026-11-27T22:36:13Z"
-    },
-    {
-      "sha": "75ce3dc",
-      "prefix": "agent",
-      "title": "🟢 148 houses inaugurated at Krishnagiri Sri Lankan Tamil camp; cash assistance e",
-      "timestamp": "2026-11-26T22:54:47Z"
     }
   ],
   "escalated_list": [
@@ -256,11 +256,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-has-betrayed-tns-interests-on-delimitation-aadhav-arjuna/article71758481.ece",
-      "skip_reason": "This article reports a political speech by Public Works Minister Aadhav Arjuna at a TVK party rally, in which he attacks the DMK for allegedly betraying Tamil Nadu's interests on delimitation. The und"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/cities/Coimbatore/citu-appeals-for-leave-during-hethai-amman-festival-for-tasmac-employees-in-the-nilgiris/article71760601.ece",
@@ -750,9 +745,44 @@
       "title": "",
       "url": "https://www.thehindu.com/news/cities/Madurai/madurai-corporation-council-condemns-tvk-led-govt-over-three-day-pongal-event/article71868053.ece",
       "skip_reason": "This article covers a Madurai Corporation council condemnation resolution and a threat to wave black flags at Karnataka CM Shivakumar — both are political symbolism and opposition theatre with no gove"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/video-clips-misrepresent-ambulance-movement-during-cm-vijays-roadshow-tirunelveli-police/article71871243.ece",
+      "skip_reason": "This article is explicitly meta-news about a social media misinformation controversy — the Tirunelveli City Police rebutting viral videos about ambulances during CM Mr. Vijay's roadshow. It falls squa"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "3d252d9",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay directs repatriation coordination after seafarer killed in Hormuz",
+      "timestamp": "2026-12-30T23:45:21Z"
+    },
+    {
+      "sha": "a434701",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay appoints two Special Advisers via G.O. — disclosed only through R",
+      "timestamp": "2026-12-30T23:45:21Z"
+    },
+    {
+      "sha": "242102d",
+      "prefix": "agent",
+      "title": "⚖️ Madras HC issues notices to TN government and TASMAC over bars-near-liquor-sh",
+      "timestamp": "2026-12-30T23:45:21Z"
+    },
+    {
+      "sha": "01f9dff",
+      "prefix": "agent",
+      "title": "🟢 CM Mr. Vijay redesignates Aadhav Arjuna to Municipal Administration, Public Wo",
+      "timestamp": "2026-12-30T23:45:20Z"
+    },
+    {
+      "sha": "e1a2116",
+      "prefix": "agent",
+      "title": "✅ Pongal 2027: ₹1,000 cash + gift hampers announced for 2.26 crore ration card f",
+      "timestamp": "2026-12-30T23:45:20Z"
+    },
     {
       "sha": "ff74c85",
       "prefix": "agent",
@@ -782,43 +812,13 @@
       "prefix": "agent",
       "title": "🟢 Tamil Nadu declares 24 of 38 districts drought-hit; ₹1,000 crore first-phase r",
       "timestamp": "2026-12-27T18:44:05Z"
-    },
-    {
-      "sha": "e67dde5",
-      "prefix": "agent",
-      "title": "🟢 CM inaugurates two hostel buildings at Govt Dental College — 990 students, ₹16",
-      "timestamp": "2026-12-24T19:48:04Z"
-    },
-    {
-      "sha": "5d208f3",
-      "prefix": "agent",
-      "title": "🟢 24 districts declared drought-affected; ₹1,000 crore first-phase relief ordere",
-      "timestamp": "2026-12-23T19:48:40Z"
-    },
-    {
-      "sha": "e96b6a8",
-      "prefix": "agent",
-      "title": "✅ CM Mr. Vijay distributes ₹12.34 cr to 64 startups under TANSEED and Space Tech",
-      "timestamp": "2026-12-21T22:01:42Z"
-    },
-    {
-      "sha": "064d27c",
-      "prefix": "agent",
-      "title": "🟨 CM Mr. Vijay writes to PM Modi demanding withdrawal of NBWL Mekedatu survey cl",
-      "timestamp": "2026-12-21T22:01:41Z"
-    },
-    {
-      "sha": "7e8128e",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay's maiden Nilgiris visit — ₹167 cr in projects, ₹55 cr welfare to",
-      "timestamp": "2026-12-18T18:41:30Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-30T02:36:52.846299+05:30",
-    "candidates": 5,
-    "published": 2,
-    "escalated": 1,
+    "ts": "2026-12-31T05:15:21.162747+05:30",
+    "candidates": 6,
+    "published": 5,
+    "escalated": 0,
     "errors": 0
   }
 }
