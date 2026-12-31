@@ -1,17 +1,29 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2026-12-31T05:15:24.121557+05:30",
-  "candidates_surfaced": 147,
-  "auto_verified": 22,
-  "auto_verified_pct": 15,
+  "as_of": "2027-01-01T02:21:28.941954+05:30",
+  "candidates_surfaced": 151,
+  "auto_verified": 24,
+  "auto_verified_pct": 16,
   "escalated": 24,
   "escalated_pct": 16,
-  "autonomous_commits": 22,
+  "autonomous_commits": 24,
   "operator_edited": 0,
-  "skipped": 99,
-  "cost_this_month_usd": 6.52,
-  "cost_per_published_entry_usd": 0.3,
+  "skipped": 101,
+  "cost_this_month_usd": 6.79,
+  "cost_per_published_entry_usd": 0.28,
   "autonomous_commits_list": [
+    {
+      "sha": "f77b93b",
+      "prefix": "agent",
+      "title": "🟢 CM flags off 1,402 police and forensic vehicles — ₹144.97 crore fleet inductio",
+      "timestamp": "2026-12-31T20:51:26Z"
+    },
+    {
+      "sha": "0713c21",
+      "prefix": "agent",
+      "title": "🟨 CM Mr. Vijay writes to EAM Jaishankar seeking release of 26 fishermen held by",
+      "timestamp": "2026-12-31T20:51:26Z"
+    },
     {
       "sha": "3d252d9",
       "prefix": "agent",
@@ -119,18 +131,6 @@
       "prefix": "agent",
       "title": "⚖️ Madras HC dismisses election petitions against TVK MLA in Tiruvallur, DMK MLA",
       "timestamp": "2026-12-13T05:31:36Z"
-    },
-    {
-      "sha": "2f2401f",
-      "prefix": "agent",
-      "title": "✅ Pongal 2027 free dhotis and sarees: 50% of 1.77 crore units produced, Minister",
-      "timestamp": "2026-12-10T04:55:08Z"
-    },
-    {
-      "sha": "963df61",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay inspects Cheyyar SIPCOT SEZ — 55+ firms, 33,700 workers reviewed",
-      "timestamp": "2026-12-09T00:38:07Z"
     }
   ],
   "escalated_list": [
@@ -256,21 +256,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/citu-appeals-for-leave-during-hethai-amman-festival-for-tasmac-employees-in-the-nilgiris/article71760601.ece",
-      "skip_reason": "This article covers a union (CITU) appeal to the Nilgiris District Collector requesting holiday leave for TASMAC employees during the Hethai Amman festival. There is no governance action here — no exe"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/chennai/chennai-mayor-r-priya-criticises-tvk-led-tamil-nadu-govt-over-false-promises/article71759945.ece",
-      "skip_reason": "This article reports a political speech by Chennai Mayor R. Priya (a DMK member, the senior coalition partner in the TVK-led government) criticising the government at a Corporation council meeting. Th"
-    },
-    {
-      "title": "",
-      "url": "https://theprint.in/india/dmk-slams-tncc-chief-tagore-over-delimitation-row-accuses-him-of-betraying-alliance/3113004/",
-      "skip_reason": "This article covers an intra-opposition political spat between the DMK (now in opposition after losing the 2026 Tamil Nadu Assembly election) and the TNCC chief Manickam Tagore over the delimitation r"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inspects-bronze-idols-repatriated-from-us-netherlands/article71768604.ece",
@@ -750,9 +735,46 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/video-clips-misrepresent-ambulance-movement-during-cm-vijays-roadshow-tirunelveli-police/article71871243.ece",
       "skip_reason": "This article is explicitly meta-news about a social media misinformation controversy — the Tirunelveli City Police rebutting viral videos about ambulances during CM Mr. Vijay's roadshow. It falls squa"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-flag-colours-on-public-toilet-block-repainted-at-tirukkoyilur-govt-hospital-after-controversy/article71875408.ece",
+      "skip_reason": "This story is a factional/political symbolism incident — a municipal toilet block was painted in TVK party colours (yellow and red), went viral, was repainted, and an administrative inquiry was ordere"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riots-expose-tvk-led-governments-administrative-failure-nainar-nagenthran/article71875244.ece",
+      "skip_reason": "This article is an opposition political statement — BJP State president Nainar Nagenthran demanding resignations via an X post in response to the Madurai Central Prison riots. While the underlying pri"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/former-mla-selva-mohandas-pandian-expelled-from-aiadmk/article71875929.ece",
+      "skip_reason": "This article reports the expulsion of a former AIADMK MLA (Selva Mohandas Pandian) from an opposition party, with unconfirmed speculation that he may join the ruling TVK. The expulsion is an internal "
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-lodges-breach-of-privilege-complaints-against-tamil-nadu-ministers-aadhav-arjuna-nirmal-kumar/article71875914.ece",
+      "skip_reason": "This article covers the DMK (opposition) filing breach-of-privilege complaints against TVK ministers and MLAs with the Assembly Speaker. While corroborated by four independent outlets and factually co"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-gave-up-water-supply-portfolio-to-avoid-blame-alleges-mk-stalin/article71875977.ece",
+      "skip_reason": "This article reports an opposition social media statement by DMK president M.K. Stalin alleging political motive behind CM Mr. Vijay's cabinet reshuffle. The underlying governance event — the transfer"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "f77b93b",
+      "prefix": "agent",
+      "title": "🟢 CM flags off 1,402 police and forensic vehicles — ₹144.97 crore fleet inductio",
+      "timestamp": "2026-12-31T20:51:26Z"
+    },
+    {
+      "sha": "0713c21",
+      "prefix": "agent",
+      "title": "🟨 CM Mr. Vijay writes to EAM Jaishankar seeking release of 26 fishermen held by",
+      "timestamp": "2026-12-31T20:51:26Z"
+    },
     {
       "sha": "3d252d9",
       "prefix": "agent",
@@ -800,24 +822,12 @@
       "prefix": "agent",
       "title": "🟨 CM Mr. Vijay to lead all-party TN delegation to PM Modi on Mekedatu dam",
       "timestamp": "2026-12-28T23:43:06Z"
-    },
-    {
-      "sha": "cbb19af",
-      "prefix": "agent",
-      "title": "🟨 TN all-party meeting adopts unanimous resolution against Mekedatu; CM Mr. Vija",
-      "timestamp": "2026-12-28T23:43:05Z"
-    },
-    {
-      "sha": "aec6c55",
-      "prefix": "agent",
-      "title": "🟢 Tamil Nadu declares 24 of 38 districts drought-hit; ₹1,000 crore first-phase r",
-      "timestamp": "2026-12-27T18:44:05Z"
     }
   ],
   "last_run": {
-    "ts": "2026-12-31T05:15:21.162747+05:30",
-    "candidates": 6,
-    "published": 5,
+    "ts": "2027-01-01T02:21:26.065298+05:30",
+    "candidates": 7,
+    "published": 2,
     "escalated": 0,
     "errors": 0
   }

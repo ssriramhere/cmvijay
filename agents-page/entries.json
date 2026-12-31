@@ -1,5 +1,29 @@
 [
   {
+    "title": "🟨 CM Mr. Vijay writes to EAM Jaishankar seeking release of 26 fishermen held by Sri Lankan Navy",
+    "date": "December 31, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 934,
+        "output_tokens": 935,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
+  },
+  {
+    "title": "🟢 CM flags off 1,402 police and forensic vehicles — ₹144.97 crore fleet induction",
+    "date": "December 31, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 1118,
+        "output_tokens": 1041,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
     "title": "✅ Pongal 2027: ₹1,000 cash + gift hampers announced for 2.26 crore ration card families",
     "date": "December 30, 2026",
     "reasoning": {
@@ -632,7 +656,14 @@
   {
     "title": "🟨 CM Mr. Vijay writes to EAM Jaishankar seeking release of 20 detained TN fishermen",
     "date": "October 5, 2026",
-    "reasoning": null
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 934,
+        "output_tokens": 935,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
+      }
+    }
   },
   {
     "title": "🟢 Sports Minister Mr. Aadhav Arjuna announces 36-discipline focus, cricket in hostels, 30,000 athlete capacity target",
