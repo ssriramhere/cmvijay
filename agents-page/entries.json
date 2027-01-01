@@ -1,5 +1,29 @@
 [
   {
+    "title": "🟢 Tamil Nadu sanctions ₹182.26 crore in Pongal bonuses and gifts for state employees",
+    "date": "January 1, 2027",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 909,
+        "output_tokens": 786,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
+    "title": "🟨 CM Mr. Vijay writes to PM Modi seeking ₹8,000 crore Central drought relief for Tamil Nadu",
+    "date": "January 1, 2027",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 1118,
+        "output_tokens": 1032,
+        "cache_read_tokens": 1373,
+        "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
     "title": "🟨 CM Mr. Vijay writes to EAM Jaishankar seeking release of 26 fishermen held by Sri Lankan Navy",
     "date": "December 31, 2026",
     "reasoning": {
@@ -20,6 +44,18 @@
         "output_tokens": 1041,
         "cache_read_tokens": 1373,
         "cache_creation_tokens": 0
+      }
+    }
+  },
+  {
+    "title": "🟢 New MAWS Minister Mr. Aadhav Arjuna holds first departmental review, directs alternative water source identification",
+    "date": "December 31, 2026",
+    "reasoning": {
+      "drafter_usage": {
+        "input_tokens": 861,
+        "output_tokens": 898,
+        "cache_read_tokens": 0,
+        "cache_creation_tokens": 1373
       }
     }
   },

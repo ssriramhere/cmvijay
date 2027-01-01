@@ -1,17 +1,35 @@
 {
   "period": "Rolling 30 days",
-  "as_of": "2027-01-01T02:21:28.941954+05:30",
-  "candidates_surfaced": 151,
-  "auto_verified": 24,
-  "auto_verified_pct": 16,
-  "escalated": 24,
-  "escalated_pct": 16,
-  "autonomous_commits": 24,
+  "as_of": "2027-01-02T02:42:40.985489+05:30",
+  "candidates_surfaced": 150,
+  "auto_verified": 27,
+  "auto_verified_pct": 18,
+  "escalated": 21,
+  "escalated_pct": 14,
+  "autonomous_commits": 27,
   "operator_edited": 0,
-  "skipped": 101,
-  "cost_this_month_usd": 6.79,
-  "cost_per_published_entry_usd": 0.28,
+  "skipped": 100,
+  "cost_this_month_usd": 6.73,
+  "cost_per_published_entry_usd": 0.25,
   "autonomous_commits_list": [
+    {
+      "sha": "dbf399c",
+      "prefix": "agent",
+      "title": "🟨 CM Mr. Vijay writes to PM Modi seeking ₹8,000 crore Central drought relief for",
+      "timestamp": "2027-01-01T21:12:37Z"
+    },
+    {
+      "sha": "fca7b3a",
+      "prefix": "agent",
+      "title": "🟢 Tamil Nadu sanctions ₹182.26 crore in Pongal bonuses and gifts for state emplo",
+      "timestamp": "2027-01-01T21:12:37Z"
+    },
+    {
+      "sha": "8319c6e",
+      "prefix": "agent",
+      "title": "🟢 New MAWS Minister Mr. Aadhav Arjuna holds first departmental review, directs a",
+      "timestamp": "2027-01-01T21:12:36Z"
+    },
     {
       "sha": "f77b93b",
       "prefix": "agent",
@@ -113,42 +131,9 @@
       "prefix": "agent",
       "title": "🟢 CM Mr. Vijay's maiden Nilgiris visit — ₹167 cr in projects, ₹55 cr welfare to",
       "timestamp": "2026-12-18T18:41:30Z"
-    },
-    {
-      "sha": "9ff364a",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay writes to Gadkari seeking permanent restoration of NH-181 ghat ro",
-      "timestamp": "2026-12-17T18:53:11Z"
-    },
-    {
-      "sha": "faad615",
-      "prefix": "agent",
-      "title": "✅ TVK govt's maiden Budget allocates ₹812 cr for brides' gold, ₹560 cr for newbo",
-      "timestamp": "2026-12-15T11:19:29Z"
-    },
-    {
-      "sha": "a46648f",
-      "prefix": "agent",
-      "title": "⚖️ Madras HC dismisses election petitions against TVK MLA in Tiruvallur, DMK MLA",
-      "timestamp": "2026-12-13T05:31:36Z"
     }
   ],
   "escalated_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-to-move-supreme-court-against-order-dismissing-his-plea-to-reject-election-petition-madras-hc-told/article71768216.ece",
-      "reasoning": "The article is well-sourced and corroborated by at least three independent outlets (The Hindu, Deccan Herald, Times of India, New Indian Express), with all key facts — judge, petitioner, constituency, date of HC order, counsel names — verified consistently. No site state contradictions or duplicates"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/free-saree-dhoti-scheme-tamil-nadu-government-planning-to-complete-production-by-month-end/article71765730.ece",
-      "reasoning": "The Hindu article is well-sourced and the 1.87 crore saree/dhoti production figure is corroborated by a prior Nov 6 The Hindu report quoting the Textiles Minister directly. However, escalation is warranted for two reasons: (1) the article contains an internal factual tension — the Ministry source cl"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece",
-      "reasoning": "The CMEHIS launch on Dec 1, 2026 is well-confirmed by three independent sources (The Hindu, New Indian Express, Times of India) with consistent facts — 38 lakh beneficiaries aged 70+, no income limit, 2,168 hospitals, G.O. dated Nov 16. However, escalation is warranted for two reasons: (1) The close"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-sexual-harassment-charges-by-woman-ias-officer-compilation/article71761071.ece",
@@ -256,21 +241,6 @@
     }
   ],
   "skipped_list": [
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inspects-bronze-idols-repatriated-from-us-netherlands/article71768604.ece",
-      "skip_reason": "This is a ceremonial inspection event — CM Mr. Vijay viewing repatriated bronze idols at the Secretariat — with no underlying executive order, cabinet decision, scheme launch, or policy action by the "
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-supported-delimitation-bill-to-evade-ed-cases-alleges-tamil-nadu-law-minister/article71768166.ece",
-      "skip_reason": "This article reports statements made by TVK ministers (C.T.R. Nirmal Kumar and Rajmohan) accusing the DMK of supporting the Delimitation Bill to evade ED cases. This is squarely factional/political rh"
-    },
-    {
-      "title": "",
-      "url": "https://www.thehindu.com/news/cities/Vijayawada/no-tap-no-toilet-no-electricity-families-with-tamil-roots-left-behind-in-a-vijayawada-slum-for-60-years/article71761746.ece",
-      "skip_reason": "This article is about a slum in Vijayawada, Andhra Pradesh — a city governed by the Andhra Pradesh state government, not Tamil Nadu. The Tamil Nadu government led by CM Mr. Vijay has zero jurisdiction"
-    },
     {
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-chief-minister-distributes-welfare-assistance-to-persons-with-disabilities-at-thiran-thiruvizha/article71772817.ece",
@@ -760,9 +730,37 @@
       "title": "",
       "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-gave-up-water-supply-portfolio-to-avoid-blame-alleges-mk-stalin/article71875977.ece",
       "skip_reason": "This article reports an opposition social media statement by DMK president M.K. Stalin alleging political motive behind CM Mr. Vijay's cabinet reshuffle. The underlying governance event — the transfer"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-governance-issues-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
+      "skip_reason": "This article is an opposition press conference by BJP's L. Murugan criticising the TVK government across a broad range of issues. It falls squarely within the 'political symbolism / factional manoeuvr"
+    },
+    {
+      "title": "",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/opposition-leaders-flay-tn-government-over-sexual-assault-of-minor-girl-with-disabilities-in-thanjavur/article71879707.ece",
+      "skip_reason": "This article is entirely composed of opposition political statements (Udhayanidhi Stalin and Anbumani Ramadoss) criticising the TVK government over a criminal incident in Thanjavur. There is no govern"
     }
   ],
   "recent_commits": [
+    {
+      "sha": "dbf399c",
+      "prefix": "agent",
+      "title": "🟨 CM Mr. Vijay writes to PM Modi seeking ₹8,000 crore Central drought relief for",
+      "timestamp": "2027-01-01T21:12:37Z"
+    },
+    {
+      "sha": "fca7b3a",
+      "prefix": "agent",
+      "title": "🟢 Tamil Nadu sanctions ₹182.26 crore in Pongal bonuses and gifts for state emplo",
+      "timestamp": "2027-01-01T21:12:37Z"
+    },
+    {
+      "sha": "8319c6e",
+      "prefix": "agent",
+      "title": "🟢 New MAWS Minister Mr. Aadhav Arjuna holds first departmental review, directs a",
+      "timestamp": "2027-01-01T21:12:36Z"
+    },
     {
       "sha": "f77b93b",
       "prefix": "agent",
@@ -804,30 +802,12 @@
       "prefix": "agent",
       "title": "✅ Pongal 2027: ₹1,000 cash + gift hampers announced for 2.26 crore ration card f",
       "timestamp": "2026-12-30T23:45:20Z"
-    },
-    {
-      "sha": "ff74c85",
-      "prefix": "agent",
-      "title": "🟢 CM Mr. Vijay inaugurates 14 projects worth ₹418.64 cr in Tirunelveli; lays 44",
-      "timestamp": "2026-12-29T21:06:52Z"
-    },
-    {
-      "sha": "8902f94",
-      "prefix": "agent",
-      "title": "🟢 Tamil Nadu declares all 38 districts drought-affected; ₹6,000 cr relief and em",
-      "timestamp": "2026-12-29T21:06:52Z"
-    },
-    {
-      "sha": "4e2ef43",
-      "prefix": "agent",
-      "title": "🟨 CM Mr. Vijay to lead all-party TN delegation to PM Modi on Mekedatu dam",
-      "timestamp": "2026-12-28T23:43:06Z"
     }
   ],
   "last_run": {
-    "ts": "2027-01-01T02:21:26.065298+05:30",
-    "candidates": 7,
-    "published": 2,
+    "ts": "2027-01-02T02:42:37.075228+05:30",
+    "candidates": 5,
+    "published": 3,
     "escalated": 0,
     "errors": 0
   }
